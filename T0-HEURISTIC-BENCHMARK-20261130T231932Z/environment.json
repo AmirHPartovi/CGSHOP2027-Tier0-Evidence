@@ -1,0 +1,14 @@
+{
+  "macos_version": "27.2.1",
+  "cpu_architecture": "arm64",
+  "hw_memsize_bytes": 17179869184,
+  "physical_cpu_count": 8,
+  "logical_cpu_count": 8,
+  "python": "Python 3.13.0",
+  "python_executable": "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3.13",
+  "pyutils_version": "0.2.0",
+  "cmake": "cmake version 4.5.1",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.6.3.2)",
+  "memory_pressure": "The system has 17179869184 (1048576 pages with a page size of 16384).\n\nStats: \nPages free: 27189 \nPages purgeable: 68937 \nPages purged: 1824727 \n\nSwap I/O:\nSwapins: 0 \nSwapouts: 0 \n\nPage Q counts:\nPages active: 374349 \nPages inactive: 373821 \nPages speculative: 873 \nPages throttled: 0 \nPages wired down: 116356 \n\nCompressor Stats:\nPages used by compressor: 116631 \nPages decompressed: 2714542 \nPages compressed: 5015298 \n\nFile I/O:\nPageins: 4478597 \nPageouts: 1100 \n\nSystem-wide memory free percentage: 76%",
+  "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                    27184.\nPages active:                                 374353.\nPages inactive:                               373821.\nPages speculative:                               874.\nPages throttled:                                   0.\nPages wired down:                             116356.\nPages purgeable:                               68937.\n\"Translation faults\":                      167592772.\nPages copy-on-write:                         9733800.\nPages zero filled:                         114957424.\nPages reactivated:                           6370218.\nPages purged:                                1824727.\nFile-backed pages:                            255168.\nAnonymous pages:                              493880.\nPages stored in compressor:                   306409.\nPages occupied by compressor:                 116631.\nDecompressions:                              2714542.\nCompressions:                                5015298.\nPageins:                                     4478599.\nPageouts:                                       1100.\nSwapins:                                           0.\nSwapouts:                                          0."
+}

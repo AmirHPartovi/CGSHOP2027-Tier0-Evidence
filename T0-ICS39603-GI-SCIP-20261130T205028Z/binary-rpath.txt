@@ -1,0 +1,1 @@
+         path /Users/amirpartovi/opt/scip-10.1.0/scipoptsuite-10.1.0-macos13-arm64/lib (offset 12)

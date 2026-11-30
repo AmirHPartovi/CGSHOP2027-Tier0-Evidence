@@ -1,0 +1,7 @@
+Apple clang version 17.0.0 (clang-1700.6.3.2)
+cmake version 4.5.1
+
+SCIP config:
+#define SCIP_VERSION_MAJOR 10
+#define SCIP_VERSION_MINOR 1
+#define SCIP_VERSION_PATCH 0

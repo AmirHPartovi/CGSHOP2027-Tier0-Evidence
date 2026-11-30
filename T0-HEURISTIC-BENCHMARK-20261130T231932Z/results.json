@@ -1,0 +1,1383 @@
+{
+  "experiment": "T0-HEURISTIC-BENCHMARK-01",
+  "input_uid": "ics39603_9468_1l5",
+  "input_sha256": "1bfe30ac59bdc1079d9fa8237626c01b4022af8010916a2d14bb0b2bd5aeb9c8",
+  "coverage_anchors": 9468,
+  "algorithms": [
+    "strip",
+    "partition",
+    "anchor-cover",
+    "balanced-greedy",
+    "boustrophedon",
+    "stc",
+    "tsp-cov",
+    "frederickson",
+    "mstc",
+    "region-partition",
+    "connected-growth",
+    "local",
+    "lns",
+    "hybrid",
+    "decompose"
+  ],
+  "excluded_methods": {
+    "ilp": "vertical-column surrogate optimization, not original closed-tour makespan",
+    "ip-kont": "exact original-objective implementation unavailable"
+  },
+  "optimality_proved": false,
+  "certified_optimum": null,
+  "validated_lower_bound": null,
+  "global_optimality_gap": null,
+  "rows": [
+    {
+      "algorithm": "strip",
+      "requested_algorithm": "strip",
+      "algorithm_implementation": "strip",
+      "candidate_source": "strip",
+      "official_validation": "PASS",
+      "makespan": 19998,
+      "total_route_length": 19998,
+      "tour_vertices": 9623,
+      "route_length_per_cutter": {
+        "0": 19998
+      },
+      "relative_excess_vs_best_heuristic_percent": 104.6878198567042,
+      "solver_wall_seconds": 0.08883487499952025,
+      "solver_cpu_seconds": 0.0,
+      "solver_peak_rss_mib": 2.6875,
+      "rss_sample_count": 1,
+      "process_count_peak": 1,
+      "peak_rss_processes": [
+        {
+          "pid": 37168,
+          "ppid": 37126,
+          "rss_kib": 2752,
+          "cpu_seconds": 0.0,
+          "command": "(solver)"
+        }
+      ],
+      "official_validation_seconds": 0.17977487500138523,
+      "official_validation_peak_rss_mib": 32.734375,
+      "official_validation_exit_code": 0,
+      "termination_reason": "heuristic search completed without an optimality proof",
+      "fallback_algorithm": null,
+      "fallback_reason": null,
+      "execution_status": "COMPLETED",
+      "lns_iterations_completed": null,
+      "lns_moves_accepted": null,
+      "lns_candidates_evaluated": null,
+      "lns_infeasible_candidates": null,
+      "lns_termination_reason": null,
+      "lns_improved": null,
+      "internal_validation_status": "passed",
+      "optimality_proved": false,
+      "uid_match": true,
+      "solution_sha256": "e5186a9e7199b808939ff006cb472c318c6ceaab8234b98141f1d0cbcc79b0de",
+      "solution_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/strip.solution.json",
+      "start_timestamp_utc": "2026-11-30T23:22:00Z",
+      "end_timestamp_utc": "2026-11-30T23:22:00Z",
+      "exit_code": 0,
+      "limit_error": null,
+      "peak_sample": {
+        "timestamp_unix": 1796080920.619905,
+        "elapsed_seconds": 0.036397500000020955,
+        "aggregate_rss_kib": 2752,
+        "process_count": 1,
+        "owner_processes": [
+          {
+            "pid": 37168,
+            "ppid": 37126,
+            "rss_kib": 2752,
+            "cpu_seconds": 0.0,
+            "command": "(solver)"
+          }
+        ]
+      },
+      "process_tree_resource_metrics": {
+        "wall_seconds": 0.08883487499952025,
+        "child_process_tree_cpu_seconds": 0.0,
+        "peak_process_tree_rss_bytes": 2818048,
+        "process_tree_rss_sample_count": 1,
+        "process_tree_cpu_sample_count": 1,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/strip.rss.jsonl"
+      },
+      "official_validation_resource_metrics": {
+        "wall_seconds": 0.17977487500138523,
+        "child_process_tree_cpu_seconds": 0.1,
+        "peak_process_tree_rss_bytes": 34324480,
+        "process_tree_rss_sample_count": 2,
+        "process_tree_cpu_sample_count": 2,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/strip.official-validation.rss.jsonl"
+      },
+      "certified_optimum": null,
+      "validated_lower_bound": null,
+      "global_optimality_gap": null
+    },
+    {
+      "algorithm": "partition",
+      "requested_algorithm": "partition",
+      "algorithm_implementation": "partition",
+      "candidate_source": "partition",
+      "official_validation": "PASS",
+      "makespan": 10368,
+      "total_route_length": 10368,
+      "tour_vertices": 9506,
+      "route_length_per_cutter": {
+        "0": 10368
+      },
+      "relative_excess_vs_best_heuristic_percent": 6.120777891504606,
+      "solver_wall_seconds": 0.08734404200004064,
+      "solver_cpu_seconds": 0.0,
+      "solver_peak_rss_mib": 2.640625,
+      "rss_sample_count": 1,
+      "process_count_peak": 1,
+      "peak_rss_processes": [
+        {
+          "pid": 37182,
+          "ppid": 37126,
+          "rss_kib": 2704,
+          "cpu_seconds": 0.0,
+          "command": "(solver)"
+        }
+      ],
+      "official_validation_seconds": 0.1849909579996165,
+      "official_validation_peak_rss_mib": 33.28125,
+      "official_validation_exit_code": 0,
+      "termination_reason": "heuristic search completed without an optimality proof",
+      "fallback_algorithm": null,
+      "fallback_reason": null,
+      "execution_status": "COMPLETED",
+      "lns_iterations_completed": null,
+      "lns_moves_accepted": null,
+      "lns_candidates_evaluated": null,
+      "lns_infeasible_candidates": null,
+      "lns_termination_reason": null,
+      "lns_improved": null,
+      "internal_validation_status": "passed",
+      "optimality_proved": false,
+      "uid_match": true,
+      "solution_sha256": "aef9a92e05dae73bd0c306d782f2d3284acbaf69911951acac36a242a47326d0",
+      "solution_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/partition.solution.json",
+      "start_timestamp_utc": "2026-11-30T23:22:00Z",
+      "end_timestamp_utc": "2026-11-30T23:22:00Z",
+      "exit_code": 0,
+      "limit_error": null,
+      "peak_sample": {
+        "timestamp_unix": 1796080920.931808,
+        "elapsed_seconds": 0.03472604200032947,
+        "aggregate_rss_kib": 2704,
+        "process_count": 1,
+        "owner_processes": [
+          {
+            "pid": 37182,
+            "ppid": 37126,
+            "rss_kib": 2704,
+            "cpu_seconds": 0.0,
+            "command": "(solver)"
+          }
+        ]
+      },
+      "process_tree_resource_metrics": {
+        "wall_seconds": 0.08734404200004064,
+        "child_process_tree_cpu_seconds": 0.0,
+        "peak_process_tree_rss_bytes": 2768896,
+        "process_tree_rss_sample_count": 1,
+        "process_tree_cpu_sample_count": 1,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/partition.rss.jsonl"
+      },
+      "official_validation_resource_metrics": {
+        "wall_seconds": 0.1849909579996165,
+        "child_process_tree_cpu_seconds": 0.1,
+        "peak_process_tree_rss_bytes": 34897920,
+        "process_tree_rss_sample_count": 2,
+        "process_tree_cpu_sample_count": 2,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/partition.official-validation.rss.jsonl"
+      },
+      "certified_optimum": null,
+      "validated_lower_bound": null,
+      "global_optimality_gap": null
+    },
+    {
+      "algorithm": "anchor-cover",
+      "requested_algorithm": "anchor-cover",
+      "algorithm_implementation": "anchor-cover",
+      "candidate_source": "anchor-cover",
+      "official_validation": "PASS",
+      "makespan": 67314,
+      "total_route_length": 67314,
+      "tour_vertices": 9980,
+      "route_length_per_cutter": {
+        "0": 67314
+      },
+      "relative_excess_vs_best_heuristic_percent": 588.9866939611054,
+      "solver_wall_seconds": 6.268331749999561,
+      "solver_cpu_seconds": 6.17,
+      "solver_peak_rss_mib": 4.140625,
+      "rss_sample_count": 70,
+      "process_count_peak": 1,
+      "peak_rss_processes": [
+        {
+          "pid": 37201,
+          "ppid": 37126,
+          "rss_kib": 4240,
+          "cpu_seconds": 6.17,
+          "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/build/release/bin/solver"
+        }
+      ],
+      "official_validation_seconds": 0.17723683300027915,
+      "official_validation_peak_rss_mib": 33.296875,
+      "official_validation_exit_code": 0,
+      "termination_reason": "heuristic search completed without an optimality proof",
+      "fallback_algorithm": null,
+      "fallback_reason": null,
+      "execution_status": "COMPLETED",
+      "lns_iterations_completed": null,
+      "lns_moves_accepted": null,
+      "lns_candidates_evaluated": null,
+      "lns_infeasible_candidates": null,
+      "lns_termination_reason": null,
+      "lns_improved": null,
+      "internal_validation_status": "passed",
+      "optimality_proved": false,
+      "uid_match": true,
+      "solution_sha256": "f7116c0111169e4172c4a0c92926e7a7ec2c21a55f9697f1d4257ad55a50c335",
+      "solution_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/anchor-cover.solution.json",
+      "start_timestamp_utc": "2026-11-30T23:22:01Z",
+      "end_timestamp_utc": "2026-11-30T23:22:07Z",
+      "exit_code": 0,
+      "limit_error": null,
+      "peak_sample": {
+        "timestamp_unix": 1796080927.423875,
+        "elapsed_seconds": 6.213220541998453,
+        "aggregate_rss_kib": 4240,
+        "process_count": 1,
+        "owner_processes": [
+          {
+            "pid": 37201,
+            "ppid": 37126,
+            "rss_kib": 4240,
+            "cpu_seconds": 6.17,
+            "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/build/release/bin/solver"
+          }
+        ]
+      },
+      "process_tree_resource_metrics": {
+        "wall_seconds": 6.268331749999561,
+        "child_process_tree_cpu_seconds": 6.17,
+        "peak_process_tree_rss_bytes": 4341760,
+        "process_tree_rss_sample_count": 70,
+        "process_tree_cpu_sample_count": 70,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/anchor-cover.rss.jsonl"
+      },
+      "official_validation_resource_metrics": {
+        "wall_seconds": 0.17723683300027915,
+        "child_process_tree_cpu_seconds": 0.1,
+        "peak_process_tree_rss_bytes": 34914304,
+        "process_tree_rss_sample_count": 2,
+        "process_tree_cpu_sample_count": 2,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/anchor-cover.official-validation.rss.jsonl"
+      },
+      "certified_optimum": null,
+      "validated_lower_bound": null,
+      "global_optimality_gap": null
+    },
+    {
+      "algorithm": "balanced-greedy",
+      "requested_algorithm": "balanced-greedy",
+      "algorithm_implementation": "balanced-greedy",
+      "candidate_source": "balanced-greedy",
+      "official_validation": "PASS",
+      "makespan": 9942,
+      "total_route_length": 9942,
+      "tour_vertices": 9506,
+      "route_length_per_cutter": {
+        "0": 9942
+      },
+      "relative_excess_vs_best_heuristic_percent": 1.7604912998976459,
+      "solver_wall_seconds": 0.1787905410001258,
+      "solver_cpu_seconds": 0.09,
+      "solver_peak_rss_mib": 3.53125,
+      "rss_sample_count": 2,
+      "process_count_peak": 1,
+      "peak_rss_processes": [
+        {
+          "pid": 37314,
+          "ppid": 37126,
+          "rss_kib": 3616,
+          "cpu_seconds": 0.09,
+          "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/build/release/bin/solver"
+        }
+      ],
+      "official_validation_seconds": 0.17991512500157114,
+      "official_validation_peak_rss_mib": 33.703125,
+      "official_validation_exit_code": 0,
+      "termination_reason": "heuristic search completed without an optimality proof",
+      "fallback_algorithm": null,
+      "fallback_reason": null,
+      "execution_status": "COMPLETED",
+      "lns_iterations_completed": null,
+      "lns_moves_accepted": null,
+      "lns_candidates_evaluated": null,
+      "lns_infeasible_candidates": null,
+      "lns_termination_reason": null,
+      "lns_improved": null,
+      "internal_validation_status": "passed",
+      "optimality_proved": false,
+      "uid_match": true,
+      "solution_sha256": "2c22acb7e70152dd7431cf25e6386c3f1e30f138b4c3de455d28d63055e8d626",
+      "solution_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/balanced-greedy.solution.json",
+      "start_timestamp_utc": "2026-11-30T23:22:07Z",
+      "end_timestamp_utc": "2026-11-30T23:22:07Z",
+      "exit_code": 0,
+      "limit_error": null,
+      "peak_sample": {
+        "timestamp_unix": 1796080927.819097,
+        "elapsed_seconds": 0.12551237499974377,
+        "aggregate_rss_kib": 3616,
+        "process_count": 1,
+        "owner_processes": [
+          {
+            "pid": 37314,
+            "ppid": 37126,
+            "rss_kib": 3616,
+            "cpu_seconds": 0.09,
+            "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/build/release/bin/solver"
+          }
+        ]
+      },
+      "process_tree_resource_metrics": {
+        "wall_seconds": 0.1787905410001258,
+        "child_process_tree_cpu_seconds": 0.09,
+        "peak_process_tree_rss_bytes": 3702784,
+        "process_tree_rss_sample_count": 2,
+        "process_tree_cpu_sample_count": 2,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/balanced-greedy.rss.jsonl"
+      },
+      "official_validation_resource_metrics": {
+        "wall_seconds": 0.17991512500157114,
+        "child_process_tree_cpu_seconds": 0.09,
+        "peak_process_tree_rss_bytes": 35340288,
+        "process_tree_rss_sample_count": 2,
+        "process_tree_cpu_sample_count": 2,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/balanced-greedy.official-validation.rss.jsonl"
+      },
+      "certified_optimum": null,
+      "validated_lower_bound": null,
+      "global_optimality_gap": null
+    },
+    {
+      "algorithm": "boustrophedon",
+      "requested_algorithm": "boustrophedon",
+      "algorithm_implementation": "boustrophedon",
+      "candidate_source": "boustrophedon",
+      "official_validation": "PASS",
+      "makespan": 10574,
+      "total_route_length": 10574,
+      "tour_vertices": 167,
+      "route_length_per_cutter": {
+        "0": 10574
+      },
+      "relative_excess_vs_best_heuristic_percent": 8.229273285568066,
+      "solver_wall_seconds": 0.08948479200080328,
+      "solver_cpu_seconds": 0.0,
+      "solver_peak_rss_mib": 2.65625,
+      "rss_sample_count": 1,
+      "process_count_peak": 1,
+      "peak_rss_processes": [
+        {
+          "pid": 37328,
+          "ppid": 37126,
+          "rss_kib": 2720,
+          "cpu_seconds": 0.0,
+          "command": "(solver)"
+        }
+      ],
+      "official_validation_seconds": 0.1785781250000582,
+      "official_validation_peak_rss_mib": 34.515625,
+      "official_validation_exit_code": 0,
+      "termination_reason": "heuristic search completed without an optimality proof",
+      "fallback_algorithm": null,
+      "fallback_reason": null,
+      "execution_status": "COMPLETED",
+      "lns_iterations_completed": null,
+      "lns_moves_accepted": null,
+      "lns_candidates_evaluated": null,
+      "lns_infeasible_candidates": null,
+      "lns_termination_reason": null,
+      "lns_improved": null,
+      "internal_validation_status": "passed",
+      "optimality_proved": false,
+      "uid_match": true,
+      "solution_sha256": "437c96ceaa6eff52cf40293e7e6a41b4257d5e21f1f949ac14a564089460d6eb",
+      "solution_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/boustrophedon.solution.json",
+      "start_timestamp_utc": "2026-11-30T23:22:08Z",
+      "end_timestamp_utc": "2026-11-30T23:22:08Z",
+      "exit_code": 0,
+      "limit_error": null,
+      "peak_sample": {
+        "timestamp_unix": 1796080928.1272771,
+        "elapsed_seconds": 0.03607920800095599,
+        "aggregate_rss_kib": 2720,
+        "process_count": 1,
+        "owner_processes": [
+          {
+            "pid": 37328,
+            "ppid": 37126,
+            "rss_kib": 2720,
+            "cpu_seconds": 0.0,
+            "command": "(solver)"
+          }
+        ]
+      },
+      "process_tree_resource_metrics": {
+        "wall_seconds": 0.08948479200080328,
+        "child_process_tree_cpu_seconds": 0.0,
+        "peak_process_tree_rss_bytes": 2785280,
+        "process_tree_rss_sample_count": 1,
+        "process_tree_cpu_sample_count": 1,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/boustrophedon.rss.jsonl"
+      },
+      "official_validation_resource_metrics": {
+        "wall_seconds": 0.1785781250000582,
+        "child_process_tree_cpu_seconds": 0.1,
+        "peak_process_tree_rss_bytes": 36192256,
+        "process_tree_rss_sample_count": 2,
+        "process_tree_cpu_sample_count": 2,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/boustrophedon.official-validation.rss.jsonl"
+      },
+      "certified_optimum": null,
+      "validated_lower_bound": null,
+      "global_optimality_gap": null
+    },
+    {
+      "algorithm": "stc",
+      "requested_algorithm": "stc",
+      "algorithm_implementation": "stc",
+      "candidate_source": "stc",
+      "official_validation": "PASS",
+      "makespan": 18934,
+      "total_route_length": 18934,
+      "tour_vertices": 1002,
+      "route_length_per_cutter": {
+        "0": 18934
+      },
+      "relative_excess_vs_best_heuristic_percent": 93.79733879222108,
+      "solver_wall_seconds": 0.09045279199926881,
+      "solver_cpu_seconds": 0.0,
+      "solver_peak_rss_mib": 2.6875,
+      "rss_sample_count": 1,
+      "process_count_peak": 1,
+      "peak_rss_processes": [
+        {
+          "pid": 37341,
+          "ppid": 37126,
+          "rss_kib": 2752,
+          "cpu_seconds": 0.0,
+          "command": "(solver)"
+        }
+      ],
+      "official_validation_seconds": 0.17935108399979072,
+      "official_validation_peak_rss_mib": 33.0,
+      "official_validation_exit_code": 0,
+      "termination_reason": "heuristic search completed without an optimality proof",
+      "fallback_algorithm": null,
+      "fallback_reason": null,
+      "execution_status": "COMPLETED",
+      "lns_iterations_completed": null,
+      "lns_moves_accepted": null,
+      "lns_candidates_evaluated": null,
+      "lns_infeasible_candidates": null,
+      "lns_termination_reason": null,
+      "lns_improved": null,
+      "internal_validation_status": "passed",
+      "optimality_proved": false,
+      "uid_match": true,
+      "solution_sha256": "f9b335e65b2f8e7b8133f62c012ddda00fa0bed3b620a5a157d399d58be09eff",
+      "solution_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/stc.solution.json",
+      "start_timestamp_utc": "2026-11-30T23:22:08Z",
+      "end_timestamp_utc": "2026-11-30T23:22:08Z",
+      "exit_code": 0,
+      "limit_error": null,
+      "peak_sample": {
+        "timestamp_unix": 1796080928.4274938,
+        "elapsed_seconds": 0.03533208299995749,
+        "aggregate_rss_kib": 2752,
+        "process_count": 1,
+        "owner_processes": [
+          {
+            "pid": 37341,
+            "ppid": 37126,
+            "rss_kib": 2752,
+            "cpu_seconds": 0.0,
+            "command": "(solver)"
+          }
+        ]
+      },
+      "process_tree_resource_metrics": {
+        "wall_seconds": 0.09045279199926881,
+        "child_process_tree_cpu_seconds": 0.0,
+        "peak_process_tree_rss_bytes": 2818048,
+        "process_tree_rss_sample_count": 1,
+        "process_tree_cpu_sample_count": 1,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/stc.rss.jsonl"
+      },
+      "official_validation_resource_metrics": {
+        "wall_seconds": 0.17935108399979072,
+        "child_process_tree_cpu_seconds": 0.09,
+        "peak_process_tree_rss_bytes": 34603008,
+        "process_tree_rss_sample_count": 2,
+        "process_tree_cpu_sample_count": 2,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/stc.official-validation.rss.jsonl"
+      },
+      "certified_optimum": null,
+      "validated_lower_bound": null,
+      "global_optimality_gap": null
+    },
+    {
+      "algorithm": "tsp-cov",
+      "requested_algorithm": "tsp-cov",
+      "algorithm_implementation": "tsp-cov",
+      "candidate_source": "tsp-cov",
+      "official_validation": "PASS",
+      "makespan": 9770,
+      "total_route_length": 9770,
+      "tour_vertices": 2441,
+      "route_length_per_cutter": {
+        "0": 9770
+      },
+      "relative_excess_vs_best_heuristic_percent": 0.0,
+      "solver_wall_seconds": 7.595482833999995,
+      "solver_cpu_seconds": 7.5,
+      "solver_peak_rss_mib": 3.59375,
+      "rss_sample_count": 85,
+      "process_count_peak": 1,
+      "peak_rss_processes": [
+        {
+          "pid": 37354,
+          "ppid": 37126,
+          "rss_kib": 3680,
+          "cpu_seconds": 0.18,
+          "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/build/release/bin/solver"
+        }
+      ],
+      "official_validation_seconds": 0.1797317500004283,
+      "official_validation_peak_rss_mib": 32.9375,
+      "official_validation_exit_code": 0,
+      "termination_reason": "heuristic search completed without an optimality proof",
+      "fallback_algorithm": null,
+      "fallback_reason": null,
+      "execution_status": "COMPLETED",
+      "lns_iterations_completed": null,
+      "lns_moves_accepted": null,
+      "lns_candidates_evaluated": null,
+      "lns_infeasible_candidates": null,
+      "lns_termination_reason": null,
+      "lns_improved": null,
+      "internal_validation_status": "passed",
+      "optimality_proved": false,
+      "uid_match": true,
+      "solution_sha256": "444ac41e4ad10c77133d3dbb4caa79d33cdc98a58c120104efd38546f7c23cde",
+      "solution_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/tsp-cov.solution.json",
+      "start_timestamp_utc": "2026-11-30T23:22:08Z",
+      "end_timestamp_utc": "2026-11-30T23:22:16Z",
+      "exit_code": 0,
+      "limit_error": null,
+      "peak_sample": {
+        "timestamp_unix": 1796080928.914618,
+        "elapsed_seconds": 0.21791300000040792,
+        "aggregate_rss_kib": 3680,
+        "process_count": 1,
+        "owner_processes": [
+          {
+            "pid": 37354,
+            "ppid": 37126,
+            "rss_kib": 3680,
+            "cpu_seconds": 0.18,
+            "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/build/release/bin/solver"
+          }
+        ]
+      },
+      "process_tree_resource_metrics": {
+        "wall_seconds": 7.595482833999995,
+        "child_process_tree_cpu_seconds": 7.5,
+        "peak_process_tree_rss_bytes": 3768320,
+        "process_tree_rss_sample_count": 85,
+        "process_tree_cpu_sample_count": 85,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/tsp-cov.rss.jsonl"
+      },
+      "official_validation_resource_metrics": {
+        "wall_seconds": 0.1797317500004283,
+        "child_process_tree_cpu_seconds": 0.09,
+        "peak_process_tree_rss_bytes": 34537472,
+        "process_tree_rss_sample_count": 2,
+        "process_tree_cpu_sample_count": 2,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/tsp-cov.official-validation.rss.jsonl"
+      },
+      "certified_optimum": null,
+      "validated_lower_bound": null,
+      "global_optimality_gap": null
+    },
+    {
+      "algorithm": "frederickson",
+      "requested_algorithm": "frederickson",
+      "algorithm_implementation": "frederickson",
+      "candidate_source": "frederickson",
+      "official_validation": "PASS",
+      "makespan": 9770,
+      "total_route_length": 9770,
+      "tour_vertices": 2441,
+      "route_length_per_cutter": {
+        "0": 9770
+      },
+      "relative_excess_vs_best_heuristic_percent": 0.0,
+      "solver_wall_seconds": 7.660516959000233,
+      "solver_cpu_seconds": 7.55,
+      "solver_peak_rss_mib": 4.6875,
+      "rss_sample_count": 85,
+      "process_count_peak": 1,
+      "peak_rss_processes": [
+        {
+          "pid": 37467,
+          "ppid": 37126,
+          "rss_kib": 4800,
+          "cpu_seconds": 0.09,
+          "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/build/release/bin/solver"
+        }
+      ],
+      "official_validation_seconds": 0.18960270800016588,
+      "official_validation_peak_rss_mib": 32.203125,
+      "official_validation_exit_code": 0,
+      "termination_reason": "heuristic search completed without an optimality proof",
+      "fallback_algorithm": null,
+      "fallback_reason": null,
+      "execution_status": "COMPLETED",
+      "lns_iterations_completed": null,
+      "lns_moves_accepted": null,
+      "lns_candidates_evaluated": null,
+      "lns_infeasible_candidates": null,
+      "lns_termination_reason": null,
+      "lns_improved": null,
+      "internal_validation_status": "passed",
+      "optimality_proved": false,
+      "uid_match": true,
+      "solution_sha256": "d99ae1dccb79f3c22cc3ec67bb377de707ada6f37d1a3882a69919863865b30b",
+      "solution_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/frederickson.solution.json",
+      "start_timestamp_utc": "2026-11-30T23:22:16Z",
+      "end_timestamp_utc": "2026-11-30T23:22:24Z",
+      "exit_code": 0,
+      "limit_error": null,
+      "peak_sample": {
+        "timestamp_unix": 1796080936.62814,
+        "elapsed_seconds": 0.12056412499987346,
+        "aggregate_rss_kib": 4800,
+        "process_count": 1,
+        "owner_processes": [
+          {
+            "pid": 37467,
+            "ppid": 37126,
+            "rss_kib": 4800,
+            "cpu_seconds": 0.09,
+            "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/build/release/bin/solver"
+          }
+        ]
+      },
+      "process_tree_resource_metrics": {
+        "wall_seconds": 7.660516959000233,
+        "child_process_tree_cpu_seconds": 7.55,
+        "peak_process_tree_rss_bytes": 4915200,
+        "process_tree_rss_sample_count": 85,
+        "process_tree_cpu_sample_count": 85,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/frederickson.rss.jsonl"
+      },
+      "official_validation_resource_metrics": {
+        "wall_seconds": 0.18960270800016588,
+        "child_process_tree_cpu_seconds": 0.1,
+        "peak_process_tree_rss_bytes": 33767424,
+        "process_tree_rss_sample_count": 2,
+        "process_tree_cpu_sample_count": 2,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/frederickson.official-validation.rss.jsonl"
+      },
+      "certified_optimum": null,
+      "validated_lower_bound": null,
+      "global_optimality_gap": null
+    },
+    {
+      "algorithm": "mstc",
+      "requested_algorithm": "mstc",
+      "algorithm_implementation": "mstc",
+      "candidate_source": "mstc",
+      "official_validation": "PASS",
+      "makespan": 18934,
+      "total_route_length": 18934,
+      "tour_vertices": 1002,
+      "route_length_per_cutter": {
+        "0": 18934
+      },
+      "relative_excess_vs_best_heuristic_percent": 93.79733879222108,
+      "solver_wall_seconds": 0.09382687499964959,
+      "solver_cpu_seconds": 0.0,
+      "solver_peak_rss_mib": 2.75,
+      "rss_sample_count": 1,
+      "process_count_peak": 1,
+      "peak_rss_processes": [
+        {
+          "pid": 37606,
+          "ppid": 37126,
+          "rss_kib": 2816,
+          "cpu_seconds": 0.0,
+          "command": "(solver)"
+        }
+      ],
+      "official_validation_seconds": 0.1838610000013432,
+      "official_validation_peak_rss_mib": 34.578125,
+      "official_validation_exit_code": 0,
+      "termination_reason": "heuristic search completed without an optimality proof",
+      "fallback_algorithm": null,
+      "fallback_reason": null,
+      "execution_status": "COMPLETED",
+      "lns_iterations_completed": null,
+      "lns_moves_accepted": null,
+      "lns_candidates_evaluated": null,
+      "lns_infeasible_candidates": null,
+      "lns_termination_reason": null,
+      "lns_improved": null,
+      "internal_validation_status": "passed",
+      "optimality_proved": false,
+      "uid_match": true,
+      "solution_sha256": "b737835f1ec76b385cd0fb0b16c59ccfad3cea3ff1cff8997f65d07ba945ab4c",
+      "solution_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/mstc.solution.json",
+      "start_timestamp_utc": "2026-11-30T23:22:24Z",
+      "end_timestamp_utc": "2026-11-30T23:22:24Z",
+      "exit_code": 0,
+      "limit_error": null,
+      "peak_sample": {
+        "timestamp_unix": 1796080944.435531,
+        "elapsed_seconds": 0.038592333999986295,
+        "aggregate_rss_kib": 2816,
+        "process_count": 1,
+        "owner_processes": [
+          {
+            "pid": 37606,
+            "ppid": 37126,
+            "rss_kib": 2816,
+            "cpu_seconds": 0.0,
+            "command": "(solver)"
+          }
+        ]
+      },
+      "process_tree_resource_metrics": {
+        "wall_seconds": 0.09382687499964959,
+        "child_process_tree_cpu_seconds": 0.0,
+        "peak_process_tree_rss_bytes": 2883584,
+        "process_tree_rss_sample_count": 1,
+        "process_tree_cpu_sample_count": 1,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/mstc.rss.jsonl"
+      },
+      "official_validation_resource_metrics": {
+        "wall_seconds": 0.1838610000013432,
+        "child_process_tree_cpu_seconds": 0.1,
+        "peak_process_tree_rss_bytes": 36257792,
+        "process_tree_rss_sample_count": 2,
+        "process_tree_cpu_sample_count": 2,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/mstc.official-validation.rss.jsonl"
+      },
+      "certified_optimum": null,
+      "validated_lower_bound": null,
+      "global_optimality_gap": null
+    },
+    {
+      "algorithm": "region-partition",
+      "requested_algorithm": "region-partition",
+      "algorithm_implementation": "region-partition",
+      "candidate_source": "region-partition",
+      "official_validation": "PASS",
+      "makespan": 10574,
+      "total_route_length": 10574,
+      "tour_vertices": 167,
+      "route_length_per_cutter": {
+        "0": 10574
+      },
+      "relative_excess_vs_best_heuristic_percent": 8.229273285568066,
+      "solver_wall_seconds": 0.08938420900085475,
+      "solver_cpu_seconds": 0.0,
+      "solver_peak_rss_mib": 2.609375,
+      "rss_sample_count": 1,
+      "process_count_peak": 1,
+      "peak_rss_processes": [
+        {
+          "pid": 37619,
+          "ppid": 37126,
+          "rss_kib": 2672,
+          "cpu_seconds": 0.0,
+          "command": "(solver)"
+        }
+      ],
+      "official_validation_seconds": 0.25332820800031186,
+      "official_validation_peak_rss_mib": 4.875,
+      "official_validation_exit_code": 0,
+      "termination_reason": "heuristic search completed without an optimality proof",
+      "fallback_algorithm": null,
+      "fallback_reason": null,
+      "execution_status": "COMPLETED",
+      "lns_iterations_completed": null,
+      "lns_moves_accepted": null,
+      "lns_candidates_evaluated": null,
+      "lns_infeasible_candidates": null,
+      "lns_termination_reason": null,
+      "lns_improved": null,
+      "internal_validation_status": "passed",
+      "optimality_proved": false,
+      "uid_match": true,
+      "solution_sha256": "a43d8fcb0953e43df0ed51d61d8095a78482cc531654ad4785527b84a95d478e",
+      "solution_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/region-partition.solution.json",
+      "start_timestamp_utc": "2026-11-30T23:22:24Z",
+      "end_timestamp_utc": "2026-11-30T23:22:24Z",
+      "exit_code": 0,
+      "limit_error": null,
+      "peak_sample": {
+        "timestamp_unix": 1796080944.74258,
+        "elapsed_seconds": 0.034234834000017145,
+        "aggregate_rss_kib": 2672,
+        "process_count": 1,
+        "owner_processes": [
+          {
+            "pid": 37619,
+            "ppid": 37126,
+            "rss_kib": 2672,
+            "cpu_seconds": 0.0,
+            "command": "(solver)"
+          }
+        ]
+      },
+      "process_tree_resource_metrics": {
+        "wall_seconds": 0.08938420900085475,
+        "child_process_tree_cpu_seconds": 0.0,
+        "peak_process_tree_rss_bytes": 2736128,
+        "process_tree_rss_sample_count": 1,
+        "process_tree_cpu_sample_count": 1,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/region-partition.rss.jsonl"
+      },
+      "official_validation_resource_metrics": {
+        "wall_seconds": 0.25332820800031186,
+        "child_process_tree_cpu_seconds": 0.01,
+        "peak_process_tree_rss_bytes": 5111808,
+        "process_tree_rss_sample_count": 1,
+        "process_tree_cpu_sample_count": 1,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/region-partition.official-validation.rss.jsonl"
+      },
+      "certified_optimum": null,
+      "validated_lower_bound": null,
+      "global_optimality_gap": null
+    },
+    {
+      "algorithm": "connected-growth",
+      "requested_algorithm": "connected-growth",
+      "algorithm_implementation": "connected-growth",
+      "candidate_source": "connected-growth",
+      "official_validation": "PASS",
+      "makespan": 10574,
+      "total_route_length": 10574,
+      "tour_vertices": 167,
+      "route_length_per_cutter": {
+        "0": 10574
+      },
+      "relative_excess_vs_best_heuristic_percent": 8.229273285568066,
+      "solver_wall_seconds": 13.899976208000226,
+      "solver_cpu_seconds": 13.79,
+      "solver_peak_rss_mib": 5.859375,
+      "rss_sample_count": 156,
+      "process_count_peak": 1,
+      "peak_rss_processes": [
+        {
+          "pid": 37632,
+          "ppid": 37126,
+          "rss_kib": 6000,
+          "cpu_seconds": 8.83,
+          "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/build/release/bin/solver"
+        }
+      ],
+      "official_validation_seconds": 0.17630766700131062,
+      "official_validation_peak_rss_mib": 32.984375,
+      "official_validation_exit_code": 0,
+      "termination_reason": "heuristic search completed without an optimality proof",
+      "fallback_algorithm": null,
+      "fallback_reason": null,
+      "execution_status": "COMPLETED",
+      "lns_iterations_completed": null,
+      "lns_moves_accepted": null,
+      "lns_candidates_evaluated": null,
+      "lns_infeasible_candidates": null,
+      "lns_termination_reason": null,
+      "lns_improved": null,
+      "internal_validation_status": "passed",
+      "optimality_proved": false,
+      "uid_match": true,
+      "solution_sha256": "f67435b164f7998e6fce914339fdc9b8588dfd5dd52ff0c3d42eca03286830d6",
+      "solution_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/connected-growth.solution.json",
+      "start_timestamp_utc": "2026-11-30T23:22:25Z",
+      "end_timestamp_utc": "2026-11-30T23:22:38Z",
+      "exit_code": 0,
+      "limit_error": null,
+      "peak_sample": {
+        "timestamp_unix": 1796080953.974475,
+        "elapsed_seconds": 8.87875504099975,
+        "aggregate_rss_kib": 6000,
+        "process_count": 1,
+        "owner_processes": [
+          {
+            "pid": 37632,
+            "ppid": 37126,
+            "rss_kib": 6000,
+            "cpu_seconds": 8.83,
+            "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/build/release/bin/solver"
+          }
+        ]
+      },
+      "process_tree_resource_metrics": {
+        "wall_seconds": 13.899976208000226,
+        "child_process_tree_cpu_seconds": 13.79,
+        "peak_process_tree_rss_bytes": 6144000,
+        "process_tree_rss_sample_count": 156,
+        "process_tree_cpu_sample_count": 156,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/connected-growth.rss.jsonl"
+      },
+      "official_validation_resource_metrics": {
+        "wall_seconds": 0.17630766700131062,
+        "child_process_tree_cpu_seconds": 0.09,
+        "peak_process_tree_rss_bytes": 34586624,
+        "process_tree_rss_sample_count": 2,
+        "process_tree_cpu_sample_count": 2,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/connected-growth.official-validation.rss.jsonl"
+      },
+      "certified_optimum": null,
+      "validated_lower_bound": null,
+      "global_optimality_gap": null
+    },
+    {
+      "algorithm": "local",
+      "requested_algorithm": "local",
+      "algorithm_implementation": "local",
+      "candidate_source": "local",
+      "official_validation": "PASS",
+      "makespan": 10368,
+      "total_route_length": 10368,
+      "tour_vertices": 9506,
+      "route_length_per_cutter": {
+        "0": 10368
+      },
+      "relative_excess_vs_best_heuristic_percent": 6.120777891504606,
+      "solver_wall_seconds": 0.08939608299988322,
+      "solver_cpu_seconds": 0.0,
+      "solver_peak_rss_mib": 2.609375,
+      "rss_sample_count": 1,
+      "process_count_peak": 1,
+      "peak_rss_processes": [
+        {
+          "pid": 37829,
+          "ppid": 37126,
+          "rss_kib": 2672,
+          "cpu_seconds": 0.0,
+          "command": "(solver)"
+        }
+      ],
+      "official_validation_seconds": 0.18211787499967613,
+      "official_validation_peak_rss_mib": 32.84375,
+      "official_validation_exit_code": 0,
+      "termination_reason": "heuristic search completed without an optimality proof",
+      "fallback_algorithm": null,
+      "fallback_reason": null,
+      "execution_status": "COMPLETED",
+      "lns_iterations_completed": "0",
+      "lns_moves_accepted": "0",
+      "lns_candidates_evaluated": "0",
+      "lns_infeasible_candidates": "0",
+      "lns_termination_reason": "single_cutter",
+      "lns_improved": "false",
+      "internal_validation_status": "passed",
+      "optimality_proved": false,
+      "uid_match": true,
+      "solution_sha256": "894c5a23dd328b771a413d25b0237f6aa3e96474c1fa5079bdc61c12d02f2a51",
+      "solution_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/local.solution.json",
+      "start_timestamp_utc": "2026-11-30T23:22:39Z",
+      "end_timestamp_utc": "2026-11-30T23:22:39Z",
+      "exit_code": 0,
+      "limit_error": null,
+      "peak_sample": {
+        "timestamp_unix": 1796080959.2394419,
+        "elapsed_seconds": 0.03428120799981116,
+        "aggregate_rss_kib": 2672,
+        "process_count": 1,
+        "owner_processes": [
+          {
+            "pid": 37829,
+            "ppid": 37126,
+            "rss_kib": 2672,
+            "cpu_seconds": 0.0,
+            "command": "(solver)"
+          }
+        ]
+      },
+      "process_tree_resource_metrics": {
+        "wall_seconds": 0.08939608299988322,
+        "child_process_tree_cpu_seconds": 0.0,
+        "peak_process_tree_rss_bytes": 2736128,
+        "process_tree_rss_sample_count": 1,
+        "process_tree_cpu_sample_count": 1,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/local.rss.jsonl"
+      },
+      "official_validation_resource_metrics": {
+        "wall_seconds": 0.18211787499967613,
+        "child_process_tree_cpu_seconds": 0.1,
+        "peak_process_tree_rss_bytes": 34439168,
+        "process_tree_rss_sample_count": 2,
+        "process_tree_cpu_sample_count": 2,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/local.official-validation.rss.jsonl"
+      },
+      "certified_optimum": null,
+      "validated_lower_bound": null,
+      "global_optimality_gap": null
+    },
+    {
+      "algorithm": "lns",
+      "requested_algorithm": "lns",
+      "algorithm_implementation": "frederickson",
+      "candidate_source": "frederickson",
+      "official_validation": "PASS",
+      "makespan": 9770,
+      "total_route_length": 9770,
+      "tour_vertices": 2441,
+      "route_length_per_cutter": {
+        "0": 9770
+      },
+      "relative_excess_vs_best_heuristic_percent": 0.0,
+      "solver_wall_seconds": 7.592920541001149,
+      "solver_cpu_seconds": 7.5,
+      "solver_peak_rss_mib": 4.765625,
+      "rss_sample_count": 85,
+      "process_count_peak": 1,
+      "peak_rss_processes": [
+        {
+          "pid": 37842,
+          "ppid": 37126,
+          "rss_kib": 4880,
+          "cpu_seconds": 0.09,
+          "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/build/release/bin/solver"
+        }
+      ],
+      "official_validation_seconds": 0.18280445799973677,
+      "official_validation_peak_rss_mib": 33.15625,
+      "official_validation_exit_code": 0,
+      "termination_reason": "heuristic search completed without an optimality proof",
+      "fallback_algorithm": null,
+      "fallback_reason": null,
+      "execution_status": "COMPLETED",
+      "lns_iterations_completed": "0",
+      "lns_moves_accepted": "0",
+      "lns_candidates_evaluated": "0",
+      "lns_infeasible_candidates": "0",
+      "lns_termination_reason": "single_cutter",
+      "lns_improved": "false",
+      "internal_validation_status": "passed",
+      "optimality_proved": false,
+      "uid_match": true,
+      "solution_sha256": "ce9cb7a5875564e45dedba143a6bcfa8e4fe54980fbb5f3155a0122809678b91",
+      "solution_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/lns.solution.json",
+      "start_timestamp_utc": "2026-11-30T23:22:39Z",
+      "end_timestamp_utc": "2026-11-30T23:22:47Z",
+      "exit_code": 0,
+      "limit_error": null,
+      "peak_sample": {
+        "timestamp_unix": 1796080959.647223,
+        "elapsed_seconds": 0.12607654100065702,
+        "aggregate_rss_kib": 4880,
+        "process_count": 1,
+        "owner_processes": [
+          {
+            "pid": 37842,
+            "ppid": 37126,
+            "rss_kib": 4880,
+            "cpu_seconds": 0.09,
+            "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/build/release/bin/solver"
+          }
+        ]
+      },
+      "process_tree_resource_metrics": {
+        "wall_seconds": 7.592920541001149,
+        "child_process_tree_cpu_seconds": 7.5,
+        "peak_process_tree_rss_bytes": 4997120,
+        "process_tree_rss_sample_count": 85,
+        "process_tree_cpu_sample_count": 85,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/lns.rss.jsonl"
+      },
+      "official_validation_resource_metrics": {
+        "wall_seconds": 0.18280445799973677,
+        "child_process_tree_cpu_seconds": 0.1,
+        "peak_process_tree_rss_bytes": 34766848,
+        "process_tree_rss_sample_count": 2,
+        "process_tree_cpu_sample_count": 2,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/lns.official-validation.rss.jsonl"
+      },
+      "certified_optimum": null,
+      "validated_lower_bound": null,
+      "global_optimality_gap": null
+    },
+    {
+      "algorithm": "hybrid",
+      "requested_algorithm": "hybrid",
+      "algorithm_implementation": "frederickson",
+      "candidate_source": "frederickson",
+      "official_validation": "PASS",
+      "makespan": 9770,
+      "total_route_length": 9770,
+      "tour_vertices": 2441,
+      "route_length_per_cutter": {
+        "0": 9770
+      },
+      "relative_excess_vs_best_heuristic_percent": 0.0,
+      "solver_wall_seconds": 7.671206416000132,
+      "solver_cpu_seconds": 7.49,
+      "solver_peak_rss_mib": 5.390625,
+      "rss_sample_count": 85,
+      "process_count_peak": 1,
+      "peak_rss_processes": [
+        {
+          "pid": 37978,
+          "ppid": 37126,
+          "rss_kib": 5520,
+          "cpu_seconds": 0.09,
+          "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/build/release/bin/solver"
+        }
+      ],
+      "official_validation_seconds": 0.17636995800057775,
+      "official_validation_peak_rss_mib": 34.3125,
+      "official_validation_exit_code": 0,
+      "termination_reason": "heuristic search completed without an optimality proof",
+      "fallback_algorithm": null,
+      "fallback_reason": null,
+      "execution_status": "COMPLETED",
+      "lns_iterations_completed": "0",
+      "lns_moves_accepted": "0",
+      "lns_candidates_evaluated": "0",
+      "lns_infeasible_candidates": "0",
+      "lns_termination_reason": "single_cutter",
+      "lns_improved": "false",
+      "internal_validation_status": "passed",
+      "optimality_proved": false,
+      "uid_match": true,
+      "solution_sha256": "9c9bbb8fd8fa7ae2644d08ea81e112a8e07a40c36b2b854adf07a64e82b04585",
+      "solution_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/hybrid.solution.json",
+      "start_timestamp_utc": "2026-11-30T23:22:47Z",
+      "end_timestamp_utc": "2026-11-30T23:22:55Z",
+      "exit_code": 0,
+      "limit_error": null,
+      "peak_sample": {
+        "timestamp_unix": 1796080967.456734,
+        "elapsed_seconds": 0.12497299999995448,
+        "aggregate_rss_kib": 5520,
+        "process_count": 1,
+        "owner_processes": [
+          {
+            "pid": 37978,
+            "ppid": 37126,
+            "rss_kib": 5520,
+            "cpu_seconds": 0.09,
+            "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/build/release/bin/solver"
+          }
+        ]
+      },
+      "process_tree_resource_metrics": {
+        "wall_seconds": 7.671206416000132,
+        "child_process_tree_cpu_seconds": 7.49,
+        "peak_process_tree_rss_bytes": 5652480,
+        "process_tree_rss_sample_count": 85,
+        "process_tree_cpu_sample_count": 86,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/hybrid.rss.jsonl"
+      },
+      "official_validation_resource_metrics": {
+        "wall_seconds": 0.17636995800057775,
+        "child_process_tree_cpu_seconds": 0.09,
+        "peak_process_tree_rss_bytes": 35979264,
+        "process_tree_rss_sample_count": 2,
+        "process_tree_cpu_sample_count": 2,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/hybrid.official-validation.rss.jsonl"
+      },
+      "certified_optimum": null,
+      "validated_lower_bound": null,
+      "global_optimality_gap": null
+    },
+    {
+      "algorithm": "decompose",
+      "requested_algorithm": "decompose",
+      "algorithm_implementation": "partition",
+      "candidate_source": "partition_fallback",
+      "official_validation": "PASS",
+      "makespan": 10368,
+      "total_route_length": 10368,
+      "tour_vertices": 9506,
+      "route_length_per_cutter": {
+        "0": 10368
+      },
+      "relative_excess_vs_best_heuristic_percent": 6.120777891504606,
+      "solver_wall_seconds": 0.09085899999990943,
+      "solver_cpu_seconds": 0.0,
+      "solver_peak_rss_mib": 2.6875,
+      "rss_sample_count": 1,
+      "process_count_peak": 1,
+      "peak_rss_processes": [
+        {
+          "pid": 38299,
+          "ppid": 38275,
+          "rss_kib": 2752,
+          "cpu_seconds": 0.0,
+          "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/build/release/bin/solver"
+        }
+      ],
+      "official_validation_seconds": 0.18166912499873433,
+      "official_validation_peak_rss_mib": 33.078125,
+      "official_validation_exit_code": 0,
+      "termination_reason": "heuristic search completed without an optimality proof",
+      "fallback_algorithm": null,
+      "fallback_reason": null,
+      "execution_status": "COMPLETED",
+      "lns_iterations_completed": null,
+      "lns_moves_accepted": null,
+      "lns_candidates_evaluated": null,
+      "lns_infeasible_candidates": null,
+      "lns_termination_reason": null,
+      "lns_improved": null,
+      "internal_validation_status": "passed",
+      "optimality_proved": false,
+      "certified_optimum": null,
+      "validated_lower_bound": null,
+      "global_optimality_gap": null,
+      "uid_match": true,
+      "solution_sha256": "f51add4d37973e84bd7c896a12d574edf5ec05bcbbd79353242971dcbff5d57f",
+      "solution_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/decompose.solution.json",
+      "start_timestamp_utc": "2026-11-30T23:23:41Z",
+      "end_timestamp_utc": "2026-11-30T23:23:42Z",
+      "exit_code": 0,
+      "limit_error": null,
+      "peak_sample": {
+        "timestamp_unix": 1796081022.0322518,
+        "elapsed_seconds": 0.04007908299900009,
+        "aggregate_rss_kib": 2752,
+        "process_count": 1,
+        "owner_processes": [
+          {
+            "pid": 38299,
+            "ppid": 38275,
+            "rss_kib": 2752,
+            "cpu_seconds": 0.0,
+            "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/build/release/bin/solver"
+          }
+        ]
+      },
+      "process_tree_resource_metrics": {
+        "wall_seconds": 0.09085899999990943,
+        "child_process_tree_cpu_seconds": 0.0,
+        "peak_process_tree_rss_bytes": 2818048,
+        "process_tree_rss_sample_count": 1,
+        "process_tree_cpu_sample_count": 1,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/decompose.rss.jsonl"
+      },
+      "official_validation_resource_metrics": {
+        "wall_seconds": 0.18166912499873433,
+        "child_process_tree_cpu_seconds": 0.1,
+        "peak_process_tree_rss_bytes": 34684928,
+        "process_tree_rss_sample_count": 2,
+        "process_tree_cpu_sample_count": 2,
+        "termination_reason": "process_exited",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/decompose.official-validation.rss.jsonl"
+      }
+    }
+  ]
+}

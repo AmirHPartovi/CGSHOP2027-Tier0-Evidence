@@ -1,0 +1,6 @@
+[2026-12-01T02:52:08][INFO][tid=0x1fb061300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/ics39603_9468_1l5.instance.json
+[2026-12-01T02:52:08][INFO][tid=0x1fb061300][reader] loaded uid=ics39603_9468_1l5 region_cells=9468 cutters=1
+[2026-12-01T02:52:08][INFO][tid=0x1fb061300][solver] algorithm=boustrophedon effective_timeout=31536000.000000s cooperative_search_cap=31535995.000000s finalization_reserve=5.000000s
+[2026-12-01T02:52:08][INFO][tid=0x1fb061300][writer] writing output=/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/boustrophedon.solution.json tours=1
+[2026-12-01T02:52:08][INFO][tid=0x1fb061300][writer] solution write complete output=/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/boustrophedon.solution.json
+[2026-12-01T02:52:08][INFO][tid=0x1fb061300][solver] validated solution uid=ics39603_9468_1l5

@@ -1,0 +1,22 @@
+{
+  "physical_memory_bytes": 17179869184,
+  "available_memory_bytes": 7931265024,
+  "cap_bytes": 2326450176,
+  "cap_mib_floor": 2218,
+  "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                    11678.\nPages active:                                 395956.\nPages inactive:                               408742.\nPages speculative:                               226.\nPages throttled:                                   0.\nPages wired down:                             111513.\nPages purgeable:                               63440.\n\"Translation faults\":                       73254201.\nPages copy-on-write:                         5882841.\nPages zero filled:                          38818113.\nPages reactivated:                           1854606.\nPages purged:                                 440757.\nFile-backed pages:                            304328.\nAnonymous pages:                              500596.\nPages stored in compressor:                   200920.\nPages occupied by compressor:                  81104.\nDecompressions:                               759976.\nCompressions:                                1524949.\nPageins:                                     2037408.\nPageouts:                                        327.\nSwapins:                                           0.\nSwapouts:                                          0.\n",
+  "rss_probe": {
+    "exit_code": 0,
+    "limit_error": null,
+    "metrics": {
+      "wall_seconds": 0.29614008299995476,
+      "child_process_tree_cpu_seconds": 0.02,
+      "peak_process_tree_rss_bytes": 14008320,
+      "process_tree_rss_sample_count": 4,
+      "process_tree_cpu_sample_count": 4,
+      "termination_reason": "process_exited",
+      "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+      "cpu_measurement": "sampled cumulative process-tree CPU from ps"
+    }
+  },
+  "status": "READY"
+}

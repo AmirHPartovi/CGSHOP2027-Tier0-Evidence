@@ -1,0 +1,24 @@
+{
+  "macos_version": "27.2.1",
+  "architecture": "arm64",
+  "physical_memory_bytes": 17179869184,
+  "vm_stat_page_size_bytes": 16384,
+  "available_pages_free_inactive_speculative_purgeable": 434174,
+  "available_memory_bytes": 7113506816,
+  "available_memory_mib": 6783.96875,
+  "memory_pressure_free_percent": 73,
+  "memory_policy": {
+    "formula": "min(0.50*physical, 0.75*available_at_start, 2.166675567626953125 GiB)",
+    "physical_component_bytes": 8589934592.0,
+    "available_component_bytes": 5335130112.0,
+    "fixed_component_bytes": 2326450176.0,
+    "formula_cap_bytes": 2326450176.0,
+    "floor_mib": 2218,
+    "enforced_process_tree_cap_mib": 2218,
+    "enforced_bytes": 2325741568
+  },
+  "solver_binary": "build/scip-release-no-cli-audit/bin/scip_p1b_solver",
+  "binary_architecture": "Mach-O arm64",
+  "scip_link": "libscip.10.1.0.dylib (compat/current 10.1.0)",
+  "sdk_path": "/Users/amirpartovi/opt/scip-10.1.0/scipoptsuite-10.1.0-macos13-arm64"
+}

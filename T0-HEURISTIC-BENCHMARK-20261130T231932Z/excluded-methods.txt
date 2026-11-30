@@ -1,0 +1,2 @@
+ilp: excluded; vertical-column surrogate optimization, not original closed-tour makespan
+ip-kont: excluded; exact original-objective implementation unavailable

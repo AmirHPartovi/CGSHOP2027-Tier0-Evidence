@@ -1,0 +1,2 @@
+/usr/bin/ar qc librooted_flow_scip.a CMakeFiles/rooted_flow_scip.dir/src/solvers/scip/Json.cpp.o CMakeFiles/rooted_flow_scip.dir/src/solvers/scip/LinearModel.cpp.o CMakeFiles/rooted_flow_scip.dir/src/solvers/scip/RootedFlowBuilder.cpp.o CMakeFiles/rooted_flow_scip.dir/src/solvers/scip/RootedFlowDecoder.cpp.o CMakeFiles/rooted_flow_scip.dir/src/solvers/scip/OfficialSolutionSerializer.cpp.o CMakeFiles/rooted_flow_scip.dir/src/solvers/scip/OfficialInput.cpp.o CMakeFiles/rooted_flow_scip.dir/src/solvers/scip/ScipBackend.cpp.o
+/usr/bin/ranlib librooted_flow_scip.a

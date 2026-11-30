@@ -1,0 +1,71 @@
+### /Users/amirpartovi/opt/scip-10.1.0/scipoptsuite-10.1.0-macos13-arm64/include/scip/scip_solve.h
+
+ *
+ *  See \ref SCIP_Stage "SCIP_STAGE" for a complete list of all possible solving stages.
+ */
+SCIP_EXPORT
+SCIP_RETCODE SCIPtransformProb(
+   SCIP*                 scip                /**< SCIP data structure */
+   );
+
+/** transforms and presolves problem
+ *
+ *  @return \ref SCIP_OKAY is returned if everything worked. Otherwise a suitable error code is passed. See \ref
+ *          SCIP_Retcode "SCIP_RETCODE" for a complete list of error codes.
+ *
+ *  @pre This method can be called if @p scip is in one of the following stages:
+ *       - \ref SCIP_STAGE_PROBLEM
+ *       - \ref SCIP_STAGE_TRANSFORMED
+ *       - \ref SCIP_STAGE_PRESOLVING
+ *       - \ref SCIP_STAGE_PRESOLVED
+ *       - \ref SCIP_STAGE_SOLVED
+ *
+ *  @post After calling this method \SCIP reaches one of the following stages:
+ *        - \ref SCIP_STAGE_PRESOLVING if the presolving process was interrupted
+ *        - \ref SCIP_STAGE_PRESOLVED if the presolving process was finished and did not solve the problem
+ *        - \ref SCIP_STAGE_SOLVED if the problem was solved during presolving
+ *
+ *  See \ref SCIP_Stage "SCIP_STAGE" for a complete list of all possible solving stages.
+ */
+SCIP_EXPORT
+SCIP_RETCODE SCIPpresolve(
+   SCIP*                 scip                /**< SCIP data structure */
+   );
+
+### /Users/amirpartovi/opt/scip-10.1.0/scipoptsuite-10.1.0-macos13-arm64/include/scip/type_set.h
+
+
+/** SCIP operation stage */
+enum SCIP_Stage
+{
+   SCIP_STAGE_INIT         =  0,        /**< SCIP data structures are initialized, no problem exists */
+   SCIP_STAGE_PROBLEM      =  1,        /**< the problem is being created and modified */
+   SCIP_STAGE_TRANSFORMING =  2,        /**< the problem is being transformed into solving data space */
+   SCIP_STAGE_TRANSFORMED  =  3,        /**< the problem was transformed into solving data space */
+   SCIP_STAGE_INITPRESOLVE =  4,        /**< presolving is initialized */
+   SCIP_STAGE_PRESOLVING   =  5,        /**< the problem is being presolved */
+   SCIP_STAGE_EXITPRESOLVE =  6,        /**< presolving is exited */
+   SCIP_STAGE_PRESOLVED    =  7,        /**< the problem was presolved */
+   SCIP_STAGE_INITSOLVE    =  8,        /**< the solving process data is being initialized */
+   SCIP_STAGE_SOLVING      =  9,        /**< the problem is being solved */
+   SCIP_STAGE_SOLVED       = 10,        /**< the problem was solved */
+   SCIP_STAGE_EXITSOLVE    = 11,        /**< the solving process data is being freed */
+   SCIP_STAGE_FREETRANS    = 12,        /**< the transformed problem is being freed */
+   SCIP_STAGE_FREE         = 13         /**< SCIP data structures are being freed */
+};
+typedef enum SCIP_Stage SCIP_STAGE;
+
+### /Users/amirpartovi/opt/scip-10.1.0/scipoptsuite-10.1.0-macos13-arm64/include/scip/type_retcode.h
+
+
+/** return codes for SCIP methods: non-positive return codes are errors */
+enum SCIP_Retcode
+{
+   SCIP_OKAY               =  +1,       /**< normal termination */
+   SCIP_ERROR              =   0,       /**< unspecified error */
+   SCIP_NOMEMORY           =  -1,       /**< insufficient memory error */
+   SCIP_READERROR          =  -2,       /**< read error */
+   SCIP_WRITEERROR         =  -3,       /**< write error */
+   SCIP_NOFILE             =  -4,       /**< file not found error */
+   SCIP_FILECREATEERROR    =  -5,       /**< cannot create file */
+

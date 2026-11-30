@@ -1,0 +1,48 @@
+[  3%] Building CXX object CMakeFiles/cgshop_core.dir/src/core/Point.cpp.o
+[  3%] Building CXX object CMakeFiles/rooted_flow_scip.dir/src/solvers/scip/Json.cpp.o
+[  4%] Building CXX object CMakeFiles/cgshop_core.dir/src/core/Polyomino.cpp.o
+[  6%] Building CXX object CMakeFiles/rooted_flow_scip.dir/src/solvers/scip/LinearModel.cpp.o
+[  7%] Building CXX object CMakeFiles/cgshop_core.dir/src/core/GeometryUtils.cpp.o
+/Users/amirpartovi/Desktop/Codes/cgshop2027/src/solvers/scip/LinearModel.cpp:276:41: error: 'constants' cannot be captured because it does not have automatic storage duration
+  276 |     const auto process_block = [&hash, &constants](const unsigned char* bytes) {
+      |                                         ^
+/Users/amirpartovi/Desktop/Codes/cgshop2027/src/solvers/scip/LinearModel.cpp:257:48: note: 'constants' declared here
+  257 |     static const std::array<std::uint32_t, 64> constants = {
+      |                                                ^
+1 error generated.
+make[2]: *** [CMakeFiles/rooted_flow_scip.dir/src/solvers/scip/LinearModel.cpp.o] Error 1
+make[1]: *** [CMakeFiles/rooted_flow_scip.dir/all] Error 2
+make[1]: *** Waiting for unfinished jobs....
+[  9%] Building CXX object CMakeFiles/cgshop_core.dir/src/core/Problem.cpp.o
+[ 10%] Building CXX object CMakeFiles/cgshop_core.dir/src/core/Solution.cpp.o
+[ 12%] Building CXX object CMakeFiles/cgshop_core.dir/src/core/SolverResult.cpp.o
+[ 13%] Building CXX object CMakeFiles/cgshop_core.dir/src/core/RuntimeConfig.cpp.o
+[ 15%] Building CXX object CMakeFiles/cgshop_core.dir/src/core/ExecutionControl.cpp.o
+[ 16%] Building CXX object CMakeFiles/cgshop_core.dir/src/io/InstanceReader.cpp.o
+[ 18%] Building CXX object CMakeFiles/cgshop_core.dir/src/io/SolutionReader.cpp.o
+[ 20%] Building CXX object CMakeFiles/cgshop_core.dir/src/io/SolutionWriter.cpp.o
+[ 21%] Building CXX object CMakeFiles/cgshop_core.dir/src/utils/Logger.cpp.o
+[ 23%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/BaseAlgorithm.cpp.o
+[ 24%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/TourConstruction.cpp.o
+[ 26%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/StripAlgorithm.cpp.o
+[ 27%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/PartitioningAlgorithm.cpp.o
+[ 29%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/LocalSearch.cpp.o
+[ 30%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/AnchorCoverAlgorithm.cpp.o
+[ 32%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/BalancedGreedyRouteAlgorithm.cpp.o
+[ 33%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/BoustrophedonAlgorithm.cpp.o
+[ 35%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/StcAlgorithm.cpp.o
+[ 36%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/TspCovAlgorithm.cpp.o
+[ 38%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/FredericksonSplitAlgorithm.cpp.o
+[ 40%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/MstcAlgorithm.cpp.o
+[ 41%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/RegionPartitionAssignAlgorithm.cpp.o
+[ 43%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/IlpAlgorithm.cpp.o
+[ 44%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/ColumnGenerationAlgorithm.cpp.o
+[ 46%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/LnsMultiCutterAlgorithm.cpp.o
+[ 47%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/HybridSolver.cpp.o
+[ 49%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/RegionPartitioner.cpp.o
+[ 50%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/LocalSubproblemSolver.cpp.o
+[ 52%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/MergeSolver.cpp.o
+[ 53%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/DecomposeSolver.cpp.o
+[ 55%] Linking CXX static library libcgshop_core.a
+[ 55%] Built target cgshop_core
+make: *** [all] Error 2

@@ -1,0 +1,53 @@
+{
+  "available_memory_bytes": 8542601216,
+  "available_memory_bytes_immediately_before_run": 8542601216,
+  "available_memory_method": "vm_stat free+inactive+speculative+purgeable pages times reported page size",
+  "computed_cap_bytes": 2326450176,
+  "computed_cap_bytes_immediately_before_run": 2326450176,
+  "computed_cap_mib_floor": 2218,
+  "computed_cap_mib_floor_immediately_before_run": 2218,
+  "hard_cap_bytes": 2326450176,
+  "memory_pressure": "The system has 17179869184 (1048576 pages with a page size of 16384).\n\nStats: \nPages free: 154413 \nPages purgeable: 43546 \nPages purged: 349445 \n\nSwap I/O:\nSwapins: 0 \nSwapouts: 0 \n\nPage Q counts:\nPages active: 323305 \nPages inactive: 312522 \nPages speculative: 10931 \nPages throttled: 0 \nPages wired down: 109057 \n\nCompressor Stats:\nPages used by compressor: 98991 \nPages decompressed: 666185 \nPages compressed: 1455779 \n\nFile I/O:\nPageins: 1809387 \nPageouts: 317 \n\nSystem-wide memory free percentage: 79%\n",
+  "minimum_cap_mib": 1500,
+  "outer_pipeline_result": {
+    "exit_code": null,
+    "limit_error": "process-tree RSS exceeded 2218 MiB",
+    "peak_process_tree_rss_bytes": 2465923072,
+    "process_tree_cpu_seconds": 9.95,
+    "process_tree_rss_sample_count": 140,
+    "status": "MEMORY_LIMIT",
+    "termination_reason": "process_tree_memory_limit",
+    "wall_seconds": 9.980104332999872
+  },
+  "physical_memory_bytes": 17179869184,
+  "pipeline_outcome": {
+    "classification": "MEMORY_LIMIT",
+    "exit_code": null,
+    "limit_error": "process-tree RSS exceeded 2218 MiB",
+    "peak_process_tree_rss_bytes": 2465923072,
+    "process_tree_cpu_seconds": 9.95,
+    "process_tree_rss_sample_count": 140,
+    "sample_interval_seconds": 0.05,
+    "termination_reason": "process_tree_memory_limit",
+    "wall_seconds": 9.980104332999872
+  },
+  "rss_probe": {
+    "exit_code": 0,
+    "limit_error": null,
+    "metrics": {
+      "child_process_tree_cpu_seconds": 0.02,
+      "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+      "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+      "peak_process_tree_rss_bytes": 14073856,
+      "process_tree_cpu_sample_count": 6,
+      "process_tree_rss_sample_count": 6,
+      "termination_reason": "process_exited",
+      "wall_seconds": 0.449914999999919
+    },
+    "stderr": "",
+    "stdout": ""
+  },
+  "rss_probe_snapshot_verified": true,
+  "status": "PASS",
+  "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                   154399.\nPages active:                                 323318.\nPages inactive:                               312522.\nPages speculative:                             10932.\nPages throttled:                                   0.\nPages wired down:                             109057.\nPages purgeable:                               43546.\n\"Translation faults\":                       64352989.\nPages copy-on-write:                         5659860.\nPages zero filled:                          32409293.\nPages reactivated:                           1755445.\nPages purged:                                 349445.\nFile-backed pages:                            280285.\nAnonymous pages:                              366487.\nPages stored in compressor:                   254125.\nPages occupied by compressor:                  98991.\nDecompressions:                               666185.\nCompressions:                                1455779.\nPageins:                                     1809389.\nPageouts:                                        317.\nSwapins:                                           0.\nSwapouts:                                          0.\n"
+}

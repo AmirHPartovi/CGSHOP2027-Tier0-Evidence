@@ -1,0 +1,4 @@
+executable: /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/venv/bin/python
+python: 3.13.0 (v3.13.0:60403a5409f, Oct  7 2024, 00:37:40) [Clang 15.0.0 (clang-1500.3.9.4)]
+cgshop2027-pyutils: 0.2.0
+module: /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/venv/lib/python3.13/site-packages/cgshop2027_pyutils/__init__.py

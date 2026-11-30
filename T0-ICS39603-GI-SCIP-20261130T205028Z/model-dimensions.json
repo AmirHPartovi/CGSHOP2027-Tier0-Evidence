@@ -1,0 +1,63 @@
+{
+  "expected_reference_model_dimensions": {
+    "constraints": 367653,
+    "nonzeros": 1223372,
+    "variables": 198884
+  },
+  "formulation": "general_integer",
+  "geometry_recomputed_from_official_and_native_parser": {
+    "Nx": 84,
+    "Ny": 159,
+    "center_domain_bounds_inclusive": {
+      "x": [
+        -2,
+        81
+      ],
+      "y": [
+        -2,
+        156
+      ]
+    },
+    "coverage_incidences": 123084,
+    "cutter_offsets_P": 13,
+    "diameter_D": 241,
+    "movement_arcs": 52938,
+    "native_reported_offset_count": 13,
+    "native_reported_target_count": 9468,
+    "official_native_offset_sets_equal": true,
+    "official_native_target_sets_equal": true,
+    "official_uid": "ics39603_9468_1l5",
+    "polygon_bbox_dimensions_inclusive": {
+      "x": 81,
+      "y": 156
+    },
+    "robots": 1,
+    "source_sha256": "1bfe30ac59bdc1079d9fa8237626c01b4022af8010916a2d14bb0b2bd5aeb9c8",
+    "target_cell_bbox_coordinate_ranges": {
+      "x": [
+        0,
+        79
+      ],
+      "y": [
+        0,
+        154
+      ]
+    },
+    "target_cells_M": 9468,
+    "upper_bound_U": 2281788,
+    "useful_center_vertices": 13356
+  },
+  "native_model_metrics_available": false,
+  "observed_native_model_dimensions": {
+    "constraints": null,
+    "model_fingerprint": null,
+    "nonzeros": null,
+    "variables": null
+  },
+  "official_uid": "ics39603_9468_1l5",
+  "reason": "Outer process-tree RSS limit interrupted the pipeline before a solver result or persisted model report was produced.",
+  "solver": "SCIP 10.1.0",
+  "source_sha256": "1bfe30ac59bdc1079d9fa8237626c01b4022af8010916a2d14bb0b2bd5aeb9c8",
+  "specification": "A5-03-P1B-v1",
+  "threads": 1
+}

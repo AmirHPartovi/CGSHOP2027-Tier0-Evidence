@@ -1,0 +1,12 @@
+{
+  "digest_match": true,
+  "expected_sha256": "1bfe30ac59bdc1079d9fa8237626c01b4022af8010916a2d14bb0b2bd5aeb9c8",
+  "instance_path": "data/instances/ics39603_9468_1l5.instance.json",
+  "native_official_input_parser": "PASS",
+  "native_python_canonical_target_and_offset_sets_match": true,
+  "official_python_parser": "PASS",
+  "official_uid": "ics39603_9468_1l5",
+  "original_input_sha256_after_run": "1bfe30ac59bdc1079d9fa8237626c01b4022af8010916a2d14bb0b2bd5aeb9c8",
+  "sha256": "1bfe30ac59bdc1079d9fa8237626c01b4022af8010916a2d14bb0b2bd5aeb9c8",
+  "size_bytes": 3004
+}

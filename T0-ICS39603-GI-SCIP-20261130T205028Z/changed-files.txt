@@ -1,0 +1,4 @@
+No source files changed. The experiment used a fresh clean clone at source-checkout/.
+Build, Python environment, logs, and partial run data are all outside the original working checkout.
+The original checkout's pre-existing untracked blocked-preflight evidence directory was preserved.
+Fresh source checkout status after the run: clean, branch main, HEAD f28167a673f33a9b168ed24a37a8d4680bec709b.

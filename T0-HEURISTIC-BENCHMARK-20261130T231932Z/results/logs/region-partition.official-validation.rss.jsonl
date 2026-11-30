@@ -1,0 +1,1 @@
+{"timestamp_unix":1796080945.0203671,"elapsed_seconds":0.20128529099929438,"aggregate_rss_kib":4992,"aggregate_cpu_seconds":0.01,"process_count":1,"processes":[{"pid":37625,"ppid":37126,"rss_kib":4992,"cpu_seconds":0.01,"command":"(python3.13)"}]}

@@ -1,0 +1,42 @@
+{
+  "command": [
+    "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/venv/bin/python",
+    "-B",
+    "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-MEMORY-LIFECYCLE-20261130T211158Z/reference-model-profile.py",
+    "/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/ics39603_9468_1l5.instance.json"
+  ],
+  "exit_code": 0,
+  "limit_error": null,
+  "metrics": {
+    "child_process_tree_cpu_seconds": 5.99,
+    "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+    "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+    "peak_process_tree_rss_bytes": 901349376,
+    "process_tree_cpu_sample_count": 83,
+    "process_tree_rss_sample_count": 83,
+    "termination_reason": "process_exited",
+    "wall_seconds": 6.086134291000235
+  },
+  "resource_preflight": {
+    "available_memory_bytes": 7931265024,
+    "cap_bytes": 2326450176,
+    "cap_mib_floor": 2218,
+    "physical_memory_bytes": 17179869184,
+    "rss_probe": {
+      "exit_code": 0,
+      "limit_error": null,
+      "metrics": {
+        "child_process_tree_cpu_seconds": 0.02,
+        "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+        "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+        "peak_process_tree_rss_bytes": 14008320,
+        "process_tree_cpu_sample_count": 4,
+        "process_tree_rss_sample_count": 4,
+        "termination_reason": "process_exited",
+        "wall_seconds": 0.29614008299995476
+      }
+    },
+    "status": "READY",
+    "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                    11678.\nPages active:                                 395956.\nPages inactive:                               408742.\nPages speculative:                               226.\nPages throttled:                                   0.\nPages wired down:                             111513.\nPages purgeable:                               63440.\n\"Translation faults\":                       73254201.\nPages copy-on-write:                         5882841.\nPages zero filled:                          38818113.\nPages reactivated:                           1854606.\nPages purged:                                 440757.\nFile-backed pages:                            304328.\nAnonymous pages:                              500596.\nPages stored in compressor:                   200920.\nPages occupied by compressor:                  81104.\nDecompressions:                               759976.\nCompressions:                                1524949.\nPageins:                                     2037408.\nPageouts:                                        327.\nSwapins:                                           0.\nSwapouts:                                          0.\n"
+  }
+}

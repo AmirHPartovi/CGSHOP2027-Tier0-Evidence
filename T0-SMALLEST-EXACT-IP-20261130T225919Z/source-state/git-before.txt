@@ -1,0 +1,45 @@
+repo_root=/Users/amirpartovi/Desktop/Codes/cgshop2027
+branch=main
+head=f28167a673f33a9b168ed24a37a8d4680bec709b
+## main...origin/main
+ M CMakeLists.txt
+ M scripts/benchmark.py
+ M scripts/native_rooted_flow_pipeline.py
+ M src/solvers/scip/LinearModel.cpp
+ M src/solvers/scip/OfficialInput.cpp
+ M src/solvers/scip/ScipBackend.cpp
+ M src/solvers/scip/ScipBackend.h
+ M src/solvers/scip/scip_p1b_solver.cpp
+ M tests/test_benchmark_resources.py
+ M tests/test_native_pipeline.py
+ M tests/test_scip_backend.cpp
+?? build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/
+?? src/solvers/scip/NativeMemoryTrace.cpp
+?? src/solvers/scip/NativeMemoryTrace.h
+[staged]
+[unstaged]
+ CMakeLists.txt                         |   1 +
+ scripts/benchmark.py                   |  62 +++-
+ scripts/native_rooted_flow_pipeline.py | 166 +++++++---
+ src/solvers/scip/LinearModel.cpp       |  58 +++-
+ src/solvers/scip/OfficialInput.cpp     |   3 +
+ src/solvers/scip/ScipBackend.cpp       | 190 +++++++++++-
+ src/solvers/scip/ScipBackend.h         |  27 ++
+ src/solvers/scip/scip_p1b_solver.cpp   | 536 ++++++++++++++++++++++++++++++++-
+ tests/test_benchmark_resources.py      |  35 +++
+ tests/test_native_pipeline.py          | 362 +++++++++++++++++++++-
+ tests/test_scip_backend.cpp            |  45 +++
+ 11 files changed, 1426 insertions(+), 59 deletions(-)
+[untracked]
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/REPORT.md
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/SHA256SUMS.txt
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/changed-files.txt
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/commands-and-results.txt
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/input-identity.json
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/model-dimensions.json
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/pipeline-run.json
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/pipeline-stage-results.csv
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/resource-metrics.json
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/solver-result.json
+src/solvers/scip/NativeMemoryTrace.cpp
+src/solvers/scip/NativeMemoryTrace.h

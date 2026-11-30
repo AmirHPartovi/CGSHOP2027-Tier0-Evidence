@@ -1,0 +1,5 @@
+/Users/amirpartovi/Desktop/Codes/cgshop2027
+origin	https://github.com/AmirHPartovi/cgshop2027.git (fetch)
+origin	https://github.com/AmirHPartovi/cgshop2027.git (push)
+main
+f28167a673f33a9b168ed24a37a8d4680bec709b

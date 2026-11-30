@@ -1,0 +1,10 @@
+## main...origin/main
+ M scripts/native_rooted_flow_pipeline.py
+ M tests/test_native_pipeline.py
+?? build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/
+f28167a673f33a9b168ed24a37a8d4680bec709b
+main
+git diff --check: PASS
+ scripts/native_rooted_flow_pipeline.py | 166 +++++++++++++++++++++------
+ tests/test_native_pipeline.py          | 203 ++++++++++++++++++++++++++++++++-
+ 2 files changed, 331 insertions(+), 38 deletions(-)

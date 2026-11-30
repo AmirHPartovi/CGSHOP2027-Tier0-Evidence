@@ -1,0 +1,15 @@
+{
+  "macos": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2.1\nBuildVersion:\t\t26B131",
+  "architecture": "arm64",
+  "physical_memory_bytes": 17179869184,
+  "memory_pressure_free_percent": 67,
+  "vm_stat_available_page_components": {
+    "Pages free": 7012,
+    "Pages inactive": 336006,
+    "Pages speculative": 260,
+    "Pages purgeable": 141627
+  },
+  "vm_stat_page_size_bytes": 16384,
+  "available_memory_estimate_bytes": 7944683520,
+  "available_memory_estimate_mib": 7576.640625
+}

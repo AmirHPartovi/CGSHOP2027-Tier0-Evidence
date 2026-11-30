@@ -1,0 +1,36 @@
+{
+  "previous_evidence_directory": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-NATIVE-MEMORY-FORENSICS-20261130T212715Z",
+  "previous_manifest_verified": true,
+  "previous_manifest_entries": 1513,
+  "previous_manifest_sha256": "0b6db6b3e6e52def717eb4e0e4446d3f539585c24a5f473c5389b87eb388a54a",
+  "previous_build_only_peak_mib": 937.859375,
+  "watchdog": {
+    "function": "benchmark.run_bounded_process_with_metrics",
+    "snapshot_function": "benchmark.process_tree_snapshot",
+    "sample_interval_seconds": 0.05,
+    "timeout_seconds": 120,
+    "cap_mib": 2218,
+    "cap_bytes": 2325741568,
+    "comparison": "sampled aggregate RSS KiB > cap MiB * 1024",
+    "termination": "SIGKILL process group on POSIX"
+  },
+  "scip": {
+    "version": "10.1.0",
+    "sdk_path": "/Users/amirpartovi/opt/scip-10.1.0/scipoptsuite-10.1.0-macos13-arm64",
+    "architecture": "arm64",
+    "threads": 1,
+    "parallel/maxnthreads": 1,
+    "randomization/permutevars": false,
+    "plugins": "SCIPincludeDefaultPlugins",
+    "solver_limits": "SCIP limits/time, limits/nodes, limits/objective left at SCIP defaults; only outer 120-second watchdog",
+    "presolve_api": "SCIPpresolve called once from SCIP_STAGE_PROBLEM; no separate SCIPtransformProb"
+  },
+  "build": {
+    "build_type": "Release",
+    "compiler": "AppleClang 17.0.0.17000603",
+    "flags": "C++17; repository -Wall -Wextra -Wpedantic -Werror",
+    "build_dir": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-PRESOLVE-MEMORY-PROFILE-20261130T222843Z/build/scip-release-presolve",
+    "target": "scip_p1b_solver",
+    "dependency_manifests_modified": false
+  }
+}

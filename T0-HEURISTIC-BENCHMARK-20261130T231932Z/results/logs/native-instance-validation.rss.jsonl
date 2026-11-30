@@ -1,0 +1,1 @@
+{"timestamp_unix":1796080920.515476,"elapsed_seconds":0.042126207999899634,"aggregate_rss_kib":3248,"aggregate_cpu_seconds":0.01,"process_count":1,"processes":[{"pid":37153,"ppid":37126,"rss_kib":3248,"cpu_seconds":0.01,"command":"(solver)"}]}

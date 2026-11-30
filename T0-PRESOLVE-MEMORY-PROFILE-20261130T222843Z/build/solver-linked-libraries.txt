@@ -1,0 +1,8 @@
+/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-PRESOLVE-MEMORY-PROFILE-20261130T222843Z/build/scip-release-presolve/bin/scip_p1b_solver:
+	@rpath/libscip.10.1.0.dylib (compatibility version 10.1.0, current version 10.1.0)
+	@rpath/libgmp.10.dylib (compatibility version 16.0.0, current version 16.0.0)
+	@rpath/libgmpxx.4.dylib (compatibility version 12.0.0, current version 12.0.0)
+	@rpath/libmpfr.6.dylib (compatibility version 9.0.0, current version 9.2.0)
+	@rpath/libtbb.12.19.dylib (compatibility version 12.0.0, current version 12.19.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2000.67.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)

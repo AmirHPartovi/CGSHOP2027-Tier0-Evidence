@@ -1,0 +1,37 @@
+{
+  "algorithm": "region-partition",
+  "command": "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python -B /Users/amirpartovi/Desktop/Codes/cgshop2027/scripts/validate.py /Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/ics39603_9468_1l5.instance.json /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/region-partition.solution.json",
+  "argv": [
+    "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python",
+    "-B",
+    "/Users/amirpartovi/Desktop/Codes/cgshop2027/scripts/validate.py",
+    "/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/ics39603_9468_1l5.instance.json",
+    "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/solutions/region-partition.solution.json"
+  ],
+  "exit_code": 0,
+  "limit_error": null,
+  "peak_sample": {
+    "timestamp_unix": 1796080945.0203671,
+    "elapsed_seconds": 0.20128529099929438,
+    "aggregate_rss_kib": 4992,
+    "process_count": 1,
+    "owner_processes": [
+      {
+        "pid": 37625,
+        "ppid": 37126,
+        "rss_kib": 4992,
+        "cpu_seconds": 0.01,
+        "command": "(python3.13)"
+      }
+    ]
+  },
+  "wall_seconds": 0.25332820800031186,
+  "child_process_tree_cpu_seconds": 0.01,
+  "peak_process_tree_rss_bytes": 5111808,
+  "process_tree_rss_sample_count": 1,
+  "process_tree_cpu_sample_count": 1,
+  "termination_reason": "process_exited",
+  "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+  "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+  "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-HEURISTIC-BENCHMARK-20261130T231932Z/results/logs/region-partition.official-validation.rss.jsonl"
+}

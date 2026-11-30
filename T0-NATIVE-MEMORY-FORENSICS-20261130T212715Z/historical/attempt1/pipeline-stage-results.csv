@@ -1,0 +1,10 @@
+stage,status,duration_seconds,detail
+outer_pipeline,MEMORY_LIMIT,9.980104,Process-tree RSS exceeded 2218 MiB; killed by existing POSIX process-group supervisor
+python_input_reference_model,INCOMPLETE_OR_UNRECORDED,,Pipeline was terminated before stage results were persisted
+native_solve,NO_RESULT_MATERIALIZED,,Native solver result and optimization metrics unavailable
+python_normalization,NOT_REACHED,,Requires returned native raw assignment
+accepted_handoff,NOT_REACHED,,Requires accepted normalized assignment
+native_decode_serialize,NOT_REACHED,,No accepted handoff
+staged_official_verification,NOT_REACHED,,No staged solution
+final_publication,NOT_REACHED,,No staged validated solution
+final_official_verification,NOT_REACHED,,No final solution

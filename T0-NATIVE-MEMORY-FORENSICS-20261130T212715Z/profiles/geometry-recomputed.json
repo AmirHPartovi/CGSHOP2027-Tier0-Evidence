@@ -1,0 +1,72 @@
+{
+  "instance_uid": "ics39603_9468_1l5",
+  "source_sha256": "1bfe30ac59bdc1079d9fa8237626c01b4022af8010916a2d14bb0b2bd5aeb9c8",
+  "robots": 1,
+  "target_cells_M": 9468,
+  "target_cell_bbox_width": 80,
+  "target_cell_bbox_height": 155,
+  "cutter_offsets_P": 13,
+  "cutter_offset_bbox_x_span": 4,
+  "cutter_offset_bbox_y_span": 4,
+  "graph_grid_Nx": 84,
+  "graph_grid_Ny": 159,
+  "useful_center_vertices_N": 13356,
+  "movement_arcs_A": 52938,
+  "diameter_D": 241,
+  "upper_bound_U": 2281788,
+  "cutter_offsets": [
+    [
+      0,
+      -2
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      -2,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "derivation": "Nx=(max_target_x-min_target_x+1)+(max_offset_x-min_offset_x); Ny analogous; graph builder uses rx0-cx1..rx1-cx0 and ry0-cy1..ry1-cy0."
+}

@@ -1,0 +1,23 @@
+{
+  "random_seed": 2027,
+  "threads_per_solver": 1,
+  "benchmark_jobs": 1,
+  "per_instance_timeout_seconds": 31536000,
+  "per_algorithm_timeout_seconds": 31536000,
+  "global_run_deadline_seconds": null,
+  "memory_limit_mib": 2147483647,
+  "lns_iterations": 100000,
+  "lns_max_anchors": 20000,
+  "lns_max_move_anchors": 16,
+  "tsp_max_anchors": 20000,
+  "two_opt_passes": 12,
+  "heuristic_portfolio": [
+    "frederickson",
+    "mstc"
+  ],
+  "exact_solving_policy": "disabled",
+  "exact_solver_max_candidates": 0,
+  "difficulty_tier_filter": [
+    "all"
+  ]
+}

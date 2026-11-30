@@ -1,0 +1,15 @@
+## main...origin/main
+ M CMakeLists.txt
+ M scripts/benchmark.py
+ M scripts/native_rooted_flow_pipeline.py
+ M src/solvers/scip/LinearModel.cpp
+ M src/solvers/scip/OfficialInput.cpp
+ M src/solvers/scip/ScipBackend.cpp
+ M src/solvers/scip/ScipBackend.h
+ M src/solvers/scip/scip_p1b_solver.cpp
+ M tests/test_benchmark_resources.py
+ M tests/test_native_pipeline.py
+ M tests/test_scip_backend.cpp
+?? build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/
+?? src/solvers/scip/NativeMemoryTrace.cpp
+?? src/solvers/scip/NativeMemoryTrace.h

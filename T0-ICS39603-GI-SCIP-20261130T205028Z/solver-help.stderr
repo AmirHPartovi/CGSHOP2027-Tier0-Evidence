@@ -1,0 +1,3 @@
+usage: scip_p1b_solver --official-input FILE [--export-instance-only | --export-only] [--threads N] [--time-limit S] [--node-limit N]
+   or: scip_p1b_solver --official-input FILE --accepted-assignment FILE --output FILE
+   or: scip_p1b_solver --targets x,y;... --cutters x,y;... [--robots N] [--instance-name NAME] [--source-sha256 SHA256] [--export-only] [--threads N] [--time-limit S] [--node-limit N]

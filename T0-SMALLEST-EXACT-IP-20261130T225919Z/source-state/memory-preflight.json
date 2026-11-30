@@ -1,0 +1,16 @@
+{
+  "physical_memory_bytes": 17179869184,
+  "physical_memory_gib": 16.0,
+  "page_size_bytes": 16384,
+  "vm_stat_components": {
+    "Pages free": 123670,
+    "Pages inactive": 328409,
+    "Pages speculative": 1182,
+    "Pages purgeable": 56596
+  },
+  "available_reclaimable_bytes": 8353497088,
+  "available_reclaimable_gib": 7.7798004150390625,
+  "memory_free_percent": 75,
+  "headroom_requirement_gib": 8,
+  "preflight_pass": false
+}

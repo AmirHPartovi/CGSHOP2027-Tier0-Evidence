@@ -1,0 +1,4 @@
+scripts/native_rooted_flow_pipeline.py
+tests/test_native_pipeline.py
+
+Unrelated pre-existing untracked evidence preserved, not modified: build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/

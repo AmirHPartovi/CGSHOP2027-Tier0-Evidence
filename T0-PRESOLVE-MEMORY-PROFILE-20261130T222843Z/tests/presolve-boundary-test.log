@@ -1,0 +1,14 @@
+F
+======================================================================
+FAIL: test_scip_presolve_only_profile_never_dispatches_solve_or_extracts (__main__.NativePipelineTests.test_scip_presolve_only_profile_never_dispatches_solve_or_extracts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_native_pipeline.py", line 260, in test_scip_presolve_only_profile_never_dispatches_solve_or_extracts
+    self.assertEqual(profile["presolve_return_code"], 0)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0
+
+----------------------------------------------------------------------
+Ran 1 test in 1.262s
+
+FAILED (failures=1)

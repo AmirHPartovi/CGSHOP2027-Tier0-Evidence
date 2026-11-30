@@ -1,0 +1,2 @@
+origin	https://github.com/AmirHPartovi/cgshop2027.git (fetch)
+origin	https://github.com/AmirHPartovi/cgshop2027.git (push)

@@ -1,0 +1,71 @@
+COMMAND: python3.13 -m venv /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/venv
+EXIT_STATUS: 0
+COMMAND: /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/venv/bin/python -m pip install -r /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/source-checkout/requirements-cgshop.txt
+EXIT_STATUS: 0
+COMMAND: cmake -S /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/source-checkout -B /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/build -DCMAKE_BUILD_TYPE=Release -DCGSHOP_ENABLE_ROOTED_FLOW_SCIP=ON -DSCIP_ROOT=/Users/amirpartovi/opt/scip-10.1.0/scipoptsuite-10.1.0-macos13-arm64 -DPython3_EXECUTABLE=/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/venv/bin/python
+EXIT_STATUS: 0
+COMMAND: cmake --build /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/build --parallel 2
+EXIT_STATUS: 0
+COMMAND: /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/venv/bin/python version and pyutils distribution version
+COMMAND: file /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/build/bin/scip_p1b_solver
+EXIT_STATUS: 0
+COMMAND: otool -L /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/build/bin/scip_p1b_solver
+EXIT_STATUS: 0
+COMMAND: /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/build/bin/scip_p1b_solver --help
+EXIT_STATUS: 0
+EXIT_STATUS: 0
+COMMAND: official Python read_instance /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/source-checkout/data/instances/ics39603_9468_1l5.instance.json
+COMMAND: /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/build/bin/scip_p1b_solver --official-input /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/source-checkout/data/instances/ics39603_9468_1l5.instance.json --export-instance-only
+EXIT_STATUS: 0
+EXIT_STATUS: 0
+COMMAND: ctest --test-dir /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/build --output-on-failure
+EXIT_STATUS: 0
+COMMAND: official geometry cross-check via /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/venv/bin/python and native canonical output
+EXIT_STATUS: 0
+COMMAND: /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/venv/bin/python -B scripts/native_rooted_flow_pipeline.py --instance /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/source-checkout/data/instances/ics39603_9468_1l5.instance.json --output /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/solution/final-solution.json --work-dir /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/run-work --native-solver /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/build/bin/scip_p1b_solver --threads 1 --time-limit 240 --solver-process-timeout 270 --verifier-process-timeout 60 --verify --run-id T0-ICS39603-GI-SCIP-20261130T205028Z (run_bounded_process_with_metrics timeout=420s)
+EXIT_STATUS: 124
+
+Repository discovery and identity:
+- find likely project directories and match origin URL to AmirHPartovi/cgshop2027: EXIT_STATUS 0; found /Users/amirpartovi/Desktop/Codes/cgshop2027.
+- Original checkout `git status --short --branch`: EXIT_STATUS 0; main...origin/main with pre-existing untracked build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/.
+- Original checkout HEAD: f28167a673f33a9b168ed24a37a8d4680bec709b; branch main.
+- `git ls-remote https://github.com/AmirHPartovi/cgshop2027.git refs/heads/main`: EXIT_STATUS 0; f28167a673f33a9b168ed24a37a8d4680bec709b.
+- Fresh clean clone `git clone --branch main --single-branch https://github.com/AmirHPartovi/cgshop2027.git .../source-checkout`: EXIT_STATUS 0.
+- Fresh clone status: clean; branch main; HEAD and origin/main both f28167a673f33a9b168ed24a37a8d4680bec709b.
+
+Input, SDK and environment:
+- Exact input `shasum -a 256`: EXIT_STATUS 0; expected digest matched.
+- Expected SCIP SDK header/library presence and `file` architecture checks: EXIT_STATUS 0; all five libraries arm64.
+- Initial system Python package probe: EXIT_STATUS 0 as a diagnostic command; package absent from global Python (ModuleNotFoundError), no global install performed.
+- `python3.13 -m venv .../venv`: EXIT_STATUS 0.
+- `venv/bin/python -m pip install -r source-checkout/requirements-cgshop.txt`: EXIT_STATUS 0; cgshop2027-pyutils 0.2.0.
+- CMake Release configure with CGSHOP_ENABLE_ROOTED_FLOW_SCIP=ON, SCIP_ROOT, and pinned Python: EXIT_STATUS 0.
+- `cmake --build .../build --parallel 2`: EXIT_STATUS 0.
+- `file`, `otool -L`, and `scip_p1b_solver --help`: EXIT_STATUS 0; arm64, SCIP 10.1.0 linkage, executable loads.
+- Native official-input parser `--official-input ... --export-instance-only`: EXIT_STATUS 0; canonical UID and geometry parsed; no optimization requested.
+- Official Python input parse and canonical target/offset set comparison: EXIT_STATUS 0.
+- `ctest --test-dir .../build --output-on-failure`: EXIT_STATUS 0; 29/29 passed.
+- Resource sample via existing `run_bounded_process_with_metrics`: EXIT_STATUS 0; 6 RSS samples, peak 14,073,856 bytes.
+
+Single bounded Tier-0 experiment:
+- Pipeline invoked once with General-Integer native P1B, threads=1, time-limit=240, solver-process-timeout=270, verifier-process-timeout=60, --verify, outer timeout=420 seconds.
+- The outer existing process-tree supervisor returned code=null and `process-tree RSS exceeded 2218 MiB`; termination_reason=process_tree_memory_limit; wall=9.980104332999872s; RSS samples=140; peak=2,465,923,072 bytes; sampled process-tree CPU=9.95s.
+- Wrapper command exit status was 124 (memory-limit stop); no retry or second experiment was performed.
+- Final source checkout status and input SHA verification: EXIT_STATUS 0; source checkout remained clean at the same HEAD and input bytes retained the expected digest.
+COMMAND: otool -l /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/build/bin/scip_p1b_solver (LC_RPATH)
+EXIT_STATUS: 0
+COMMAND: DYLD_PRINT_LIBRARIES=1 /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/build/bin/scip_p1b_solver --help
+EXIT_STATUS: 0
+- `otool -l build/bin/scip_p1b_solver` and `DYLD_PRINT_LIBRARIES=1 build/bin/scip_p1b_solver --help`: EXIT_STATUS 0; LC_RPATH points to selected SDK lib directory; actual SCIP/GMP/GMPXX/MPFR/TBB paths captured in resolved-dynamic-libraries.txt.
+- Post-run partial-artifact inventory: EXIT_STATUS 0; only original-official-input.json exists in run-work; solution directory empty; pipeline stdout/stderr empty.
+- Post-run `ps` check for experiment command names: EXIT_STATUS 0; no matching pipeline or native solver process remained.
+
+Exact build/test commands:
+- `cmake -S /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/source-checkout -B /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/build -DCMAKE_BUILD_TYPE=Release -DCGSHOP_ENABLE_ROOTED_FLOW_SCIP=ON -DSCIP_ROOT=/Users/amirpartovi/opt/scip-10.1.0/scipoptsuite-10.1.0-macos13-arm64 -DPython3_EXECUTABLE=/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/venv/bin/python`: EXIT_STATUS 0.
+- `cmake --build /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/build --parallel 2`: EXIT_STATUS 0.
+- `ctest --test-dir /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/build --output-on-failure`: EXIT_STATUS 0, 29/29 passed.
+- `/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/venv/bin/python -m pip install -r /Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-ICS39603-GI-SCIP-20261130T205028Z/source-checkout/requirements-cgshop.txt`: EXIT_STATUS 0.
+- Final JSON artifact validation via `jq empty`: EXIT_STATUS 0 (8 JSON documents).
+- Source and copied-input digest verification: EXIT_STATUS 0; both matched the frozen input SHA-256.
+COMMAND: find . -type f excluding SHA256SUMS.txt | sort -z | xargs -0 shasum -a 256 > SHA256SUMS.txt
+EXIT_STATUS: 0

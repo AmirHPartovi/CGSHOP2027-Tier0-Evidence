@@ -1,0 +1,11 @@
+# Source audit: Rooted-Flow P1B memory lifecycle
+
+- `scripts/native_rooted_flow_pipeline.py:113` parses the exact input bytes with the official Python reader, derives target cells and cutter offsets, and creates `RootedFlowInstance`. It no longer constructs or returns `UnitGraph`.
+- `tools/rooted_flow/builder.py:95-98` shows `build_general_integer` independently calls `UnitGraph.from_instance(instance)`. The removed graph was therefore redundant and unused by the coordinator.
+- The General-Integer builder builds a `LinearModel`; that object is only used downstream by `normalize_assignment` and `accepted_assignment_document`. The native solve command is independent: it receives the official input, thread count and optional limits.
+- `src/solvers/scip/scip_p1b_solver.cpp:171-190` builds its own native P1B graph and General-Integer model; the backend receives that model at `ScipBackend.cpp:105` and loads SCIP variables/constraints there. The Python graph/model were not shared with the native child.
+- The revised coordinator writes native raw stdout/stderr first, parses and persists `raw-solver-result.json`, requires successful solver exit and a complete `raw_values` map, then calls `build_general_integer`. The reference model is retained through normalization and accepted-handoff serialization/digest only. It and assignment/handoff objects are released before the decoder subprocess.
+- The captured solve stdout string is written and cleared before JSON parse; parsed raw solver data is read from the persisted file. Decode/publication output strings and successful-stage error copies are cleared after persistence. The final verifier runs only after publication and no large reference model remains live.
+- Failure boundary: both attempts' partial pipeline directories prove the original-input copy. Neither contains a persisted native result, stage CSV or child log. The supervisor's process-tree peak is not evidence that SCIP optimization started.
+
+Source snapshot context: current branch `main`, HEAD `f28167a673f33a9b168ed24a37a8d4680bec709b`; only the Python coordinator and its tests are modified. The C++ solver/backend, geometry builder, graph builder, official IO, normalization policy, and mathematical P1B model are unchanged.

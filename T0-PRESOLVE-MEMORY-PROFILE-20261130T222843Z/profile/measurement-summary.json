@@ -1,0 +1,188 @@
+{
+  "classification": "PRESOLVE_PROFILE_COMPLETE",
+  "attempt_count": 1,
+  "input": {
+    "path": "data/instances/ics39603_9468_1l5.instance.json",
+    "sha256_before": "1bfe30ac59bdc1079d9fa8237626c01b4022af8010916a2d14bb0b2bd5aeb9c8",
+    "sha256_after": "1bfe30ac59bdc1079d9fa8237626c01b4022af8010916a2d14bb0b2bd5aeb9c8"
+  },
+  "model_fingerprint": "c0df37e84e37a36e669784634eb4ef04ac10060b80118d4a17a2dbd40f609e1b",
+  "fingerprint_matches_prior": true,
+  "dimensions": {
+    "robots": 1,
+    "target_cells": 9468,
+    "cutter_offsets": 13,
+    "nx": 84,
+    "ny": 159,
+    "useful_center_vertices": 13356,
+    "movement_arcs": 52938,
+    "coverage_incidences": 123084,
+    "graph_diameter": 241,
+    "upper_bound": 2281788,
+    "variables": 198884,
+    "constraints": 367653,
+    "nonzeros": 1223372
+  },
+  "memory": {
+    "cap_mib": 2218,
+    "cap_bytes": 2325741568,
+    "presolve_baseline_task_info_bytes": 981565440,
+    "presolve_baseline_task_info_mib": 936.09375,
+    "nearest_process_tree_baseline": {
+      "elapsed_seconds": 4.119475459000569,
+      "timestamp_unix": 1796078025.302829,
+      "aggregate_rss_kib": 958560,
+      "process_count": 1,
+      "processes": [
+        {
+          "pid": 27620,
+          "ppid": 27618,
+          "rss_kib": 958560,
+          "cpu_seconds": 3.86,
+          "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-PRESOLVE-MEMORY-PROFILE-20261130T222843Z/build/scip-release-presolve/bin/scip_p1b_solver"
+        }
+      ],
+      "aggregate_rss_bytes": 981565440,
+      "aggregate_rss_mib": 936.09375
+    },
+    "presolve_interval_sampled_peak": {
+      "sample_count": 321,
+      "peak_rss_kib": 1986752,
+      "peak_rss_bytes": 2034434048,
+      "peak_rss_mib": 1940.1875,
+      "peak_elapsed_seconds": 33.968320834000224,
+      "peak_timestamp_unix": 1796078055.151671,
+      "processes": [
+        {
+          "pid": 27620,
+          "ppid": 27618,
+          "rss_kib": 1986752,
+          "cpu_seconds": 33.45,
+          "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-PRESOLVE-MEMORY-PROFILE-20261130T222843Z/build/scip-release-presolve/bin/scip_p1b_solver"
+        }
+      ]
+    },
+    "process_tree_whole_run_sampled_peak": {
+      "sample_count": 371,
+      "peak_rss_kib": 2070016,
+      "peak_rss_bytes": 2119696384,
+      "peak_rss_mib": 2021.5,
+      "peak_elapsed_seconds": 34.51387954200072,
+      "peak_timestamp_unix": 1796078055.69723,
+      "processes": [
+        {
+          "pid": 27620,
+          "ppid": 27618,
+          "rss_kib": 2070016,
+          "cpu_seconds": 33.99,
+          "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-PRESOLVE-MEMORY-PROFILE-20261130T222843Z/build/scip-release-presolve/bin/scip_p1b_solver"
+        }
+      ]
+    },
+    "incremental_whole_run_peak_above_task_baseline_bytes": 1138130944,
+    "incremental_whole_run_peak_above_task_baseline_mib": 1085.40625,
+    "incremental_presolve_interval_peak_above_task_baseline_bytes": 1052868608,
+    "incremental_presolve_interval_peak_above_task_baseline_mib": 1004.09375,
+    "cap_headroom_bytes": 206045184,
+    "cap_headroom_mib": 196.5,
+    "native_current_and_ru_max_at_after_presolve": {
+      "current_bytes": 2037022720,
+      "current_mib": 1942.65625,
+      "ru_maxrss_bytes": 2037022720,
+      "ru_maxrss_mib": 1942.65625
+    },
+    "native_ru_maxrss_after_cleanup_bytes": 2123104256,
+    "native_ru_maxrss_after_cleanup_mib": 2024.75,
+    "nearest_process_tree_sample_at_presolve_boundary": {
+      "elapsed_seconds": 4.119475459000569,
+      "timestamp_unix": 1796078025.302829,
+      "aggregate_rss_kib": 958560,
+      "process_count": 1,
+      "processes": [
+        {
+          "pid": 27620,
+          "ppid": 27618,
+          "rss_kib": 958560,
+          "cpu_seconds": 3.86,
+          "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-PRESOLVE-MEMORY-PROFILE-20261130T222843Z/build/scip-release-presolve/bin/scip_p1b_solver"
+        }
+      ],
+      "aggregate_rss_bytes": 981565440,
+      "aggregate_rss_mib": 936.09375
+    },
+    "pre_presolve_sampled_peak": {
+      "timestamp_unix": 1796078025.211352,
+      "elapsed_seconds": 4.027998042000036,
+      "aggregate_rss_kib": 960240,
+      "aggregate_cpu_seconds": 3.78,
+      "process_count": 1,
+      "processes": [
+        {
+          "pid": 27620,
+          "ppid": 27618,
+          "rss_kib": 960240,
+          "cpu_seconds": 3.78,
+          "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-PRESOLVE-MEMORY-PROFILE-20261130T222843Z/build/scip-release-presolve/bin/scip_p1b_solver"
+        }
+      ]
+    }
+  },
+  "timing": {
+    "graph_build_seconds": 0.349189,
+    "native_model_build_seconds": 0.635462,
+    "initial_audit_seconds": 1.704302,
+    "fingerprint_seconds": 1.407563,
+    "scip_environment_init_seconds": 0.023807,
+    "scip_variable_build_seconds": 0.140487,
+    "scip_constraint_build_seconds": 0.484499,
+    "scip_original_problem_audit_seconds": 0.718777,
+    "scip_model_construction_total_seconds": 1.370324,
+    "scip_presolve_seconds": 29.894615,
+    "total_process_tree_wall_seconds": 34.76183470900014,
+    "native_elapsed_at_process_exit_seconds": 34.590621875,
+    "postcall_before_cleanup_sampled_peak": {
+      "sample_count": 6,
+      "peak_rss_kib": 2070016,
+      "peak_rss_bytes": 2119696384,
+      "peak_rss_mib": 2021.5,
+      "peak_elapsed_seconds": 34.51387954200072,
+      "peak_timestamp_unix": 1796078055.69723,
+      "processes": [
+        {
+          "pid": 27620,
+          "ppid": 27618,
+          "rss_kib": 2070016,
+          "cpu_seconds": 33.99,
+          "command": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-PRESOLVE-MEMORY-PROFILE-20261130T222843Z/build/scip-release-presolve/bin/scip_p1b_solver"
+        }
+      ]
+    }
+  },
+  "scip": {
+    "return_code": 1,
+    "return_code_symbol": "SCIP_OKAY",
+    "cleanup_return_code": 1,
+    "stage_before": "SCIP_STAGE_PROBLEM",
+    "stage_after": "SCIP_STAGE_PRESOLVED",
+    "status_after": "unknown",
+    "optimization_started": false,
+    "normal_solve_dispatched": false,
+    "presolve_api_call_count": 1,
+    "forbidden_solve_api_call_count": 0,
+    "boundary_violation": false,
+    "post_presolve_variable_count": 198880,
+    "post_presolve_constraint_count": 235061,
+    "fixed_variables_after_presolve": 4
+  },
+  "watchdog": {
+    "termination_reason": "process_exited",
+    "limit_error": null,
+    "samples": 371,
+    "sample_interval_seconds": 0.05,
+    "timeout_seconds": 120,
+    "sampled_process_count_values": [
+      1
+    ],
+    "rss_threshold_comparison": "strictly terminates only when sampled RSS KiB > 2218*1024"
+  }
+}

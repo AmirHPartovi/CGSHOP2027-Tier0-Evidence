@@ -1,0 +1,15 @@
+{
+  "single_tier0_attempt": true,
+  "input_sha_before_and_after": true,
+  "identity_and_dimensions": true,
+  "audit_error_free": true,
+  "one_SCIPpresolve_call": true,
+  "no_forbidden_API_or_normal_solve_dispatch": true,
+  "no_solving_stage": true,
+  "process_tree_sampled": true,
+  "below_exact_watchdog_cap": true,
+  "normal_completion": true,
+  "focused_regression_passed": true,
+  "build_completed": true,
+  "diff_check_passed": true
+}

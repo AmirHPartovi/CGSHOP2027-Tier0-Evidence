@@ -1,0 +1,33 @@
+{
+  "accepted_handoff_path": null,
+  "classification": "MEMORY_LIMIT",
+  "decoder_output_path": null,
+  "final_solution_digest": null,
+  "final_solution_exists": false,
+  "final_solution_path": "solution/final-solution.json",
+  "normalization_result_path": null,
+  "outer_limit_error": "process-tree RSS exceeded 2218 MiB",
+  "outer_termination_reason": "process_tree_memory_limit",
+  "outer_timeout_seconds": 420,
+  "outer_wall_seconds": 9.980104332999872,
+  "pipeline_started": true,
+  "process_tree_cpu_seconds": 9.95,
+  "process_tree_peak_sampled_rss_bytes": 2465923072,
+  "process_tree_rss_samples": 140,
+  "raw_solver_result_path": null,
+  "run_id": "T0-ICS39603-GI-SCIP-20261130T205028Z",
+  "solution_published": false,
+  "stage_status": {
+    "accepted_handoff": "NOT_REACHED",
+    "final_official_verifier": "NOT_REACHED",
+    "final_publication": "NOT_REACHED",
+    "native_decode": "NOT_REACHED",
+    "native_solve": "NO_RESULT_MATERIALIZED; WHETHER_OPTIMIZATION_STARTED_IS_UNOBSERVED",
+    "normalization": "NOT_REACHED",
+    "python_input_and_reference_model_preparation": "INCOMPLETE_OR_UNRECORDED",
+    "serialization": "NOT_REACHED",
+    "staged_official_verifier": "NOT_REACHED"
+  },
+  "staged_solution_exists": false,
+  "staged_solution_path": null
+}

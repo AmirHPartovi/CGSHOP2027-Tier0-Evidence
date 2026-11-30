@@ -1,0 +1,42 @@
+{
+  "command": [
+    "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-PRESOLVE-MEMORY-PROFILE-20261130T222843Z/build/scip-release-presolve/bin/scip_p1b_solver",
+    "--official-input",
+    "/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/ics39603_9468_1l5.instance.json",
+    "--profile-p1b-model"
+  ],
+  "exit_code": 0,
+  "limit_error": null,
+  "metrics": {
+    "wall_seconds": 2.7110389159997794,
+    "child_process_tree_cpu_seconds": 2.59,
+    "peak_process_tree_rss_bytes": 514768896,
+    "process_tree_rss_sample_count": 29,
+    "process_tree_cpu_sample_count": 29,
+    "termination_reason": "process_exited",
+    "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+    "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+    "process_sample_log_path": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-PRESOLVE-MEMORY-PROFILE-20261130T222843Z/profile/model-identity-preflight-final/process-tree.jsonl"
+  },
+  "rss_preflight": {
+    "rss_kib": 25136,
+    "cpu_seconds": 0.06,
+    "process_count": 2,
+    "processes": [
+      {
+        "pid": 27553,
+        "ppid": 27550,
+        "rss_kib": 23472,
+        "cpu_seconds": 0.06,
+        "command": "/Library/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python"
+      },
+      {
+        "pid": 27554,
+        "ppid": 27553,
+        "rss_kib": 1664,
+        "cpu_seconds": 0.0,
+        "command": "ps"
+      }
+    ]
+  }
+}

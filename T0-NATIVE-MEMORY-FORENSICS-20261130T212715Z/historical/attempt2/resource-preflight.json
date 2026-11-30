@@ -1,0 +1,30 @@
+{
+  "available_memory_bytes": 6852935680,
+  "cpu_architecture": "arm64",
+  "expected_input_sha256": "1bfe30ac59bdc1079d9fa8237626c01b4022af8010916a2d14bb0b2bd5aeb9c8",
+  "input_sha256_before": "1bfe30ac59bdc1079d9fa8237626c01b4022af8010916a2d14bb0b2bd5aeb9c8",
+  "instance": "/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/ics39603_9468_1l5.instance.json",
+  "macos_version": "27.2.1",
+  "memory_cap_bytes": 2326450176,
+  "memory_cap_mib_floor": 2218,
+  "memory_pressure": "The system has 17179869184 (1048576 pages with a page size of 16384).\n\nStats: \nPages free: 16714 \nPages purgeable: 8280 \nPages purged: 513068 \n\nSwap I/O:\nSwapins: 0 \nSwapouts: 0 \n\nPage Q counts:\nPages active: 393833 \nPages inactive: 392724 \nPages speculative: 554 \nPages throttled: 0 \nPages wired down: 115186 \n\nCompressor Stats:\nPages used by compressor: 90208 \nPages decompressed: 770344 \nPages compressed: 1580525 \n\nFile I/O:\nPageins: 2095106 \nPageouts: 347 \n\nSystem-wide memory free percentage: 79%\n",
+  "physical_memory_bytes": 17179869184,
+  "rss_probe": {
+    "exit_code": 0,
+    "limit_error": null,
+    "metrics": {
+      "child_process_tree_cpu_seconds": 0.02,
+      "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+      "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+      "peak_process_tree_rss_bytes": 14041088,
+      "process_tree_cpu_sample_count": 4,
+      "process_tree_rss_sample_count": 4,
+      "termination_reason": "process_exited",
+      "wall_seconds": 0.2932617910000772
+    }
+  },
+  "run_id": "T0-ICS39603-GI-SCIP-RETRY-20261130T211735Z",
+  "sample_interval_seconds": 0.05,
+  "status": "READY",
+  "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                    16711.\nPages active:                                 393835.\nPages inactive:                               392724.\nPages speculative:                               555.\nPages throttled:                                   0.\nPages wired down:                             115186.\nPages purgeable:                                8280.\n\"Translation faults\":                       75668268.\nPages copy-on-write:                         6036597.\nPages zero filled:                          40100484.\nPages reactivated:                           1921232.\nPages purged:                                 513068.\nFile-backed pages:                            303479.\nAnonymous pages:                              483635.\nPages stored in compressor:                   233477.\nPages occupied by compressor:                  90208.\nDecompressions:                               770344.\nCompressions:                                1580525.\nPageins:                                     2095108.\nPageouts:                                        347.\nSwapins:                                           0.\nSwapouts:                                          0.\n"
+}

@@ -1,0 +1,21 @@
+{
+  "rss_kib": 17664,
+  "cpu_seconds": 0.08,
+  "process_count": 2,
+  "processes": [
+    {
+      "pid": 23171,
+      "ppid": 23170,
+      "rss_kib": 16000,
+      "cpu_seconds": 0.08,
+      "command": "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python"
+    },
+    {
+      "pid": 23172,
+      "ppid": 23171,
+      "rss_kib": 1664,
+      "cpu_seconds": 0.0,
+      "command": "ps"
+    }
+  ]
+}

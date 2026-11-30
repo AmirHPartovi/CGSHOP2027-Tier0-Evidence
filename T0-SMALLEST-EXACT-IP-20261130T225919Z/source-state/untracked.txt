@@ -1,0 +1,12 @@
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/REPORT.md
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/SHA256SUMS.txt
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/changed-files.txt
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/commands-and-results.txt
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/input-identity.json
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/model-dimensions.json
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/pipeline-run.json
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/pipeline-stage-results.csv
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/resource-metrics.json
+build/maintenance-audit/T0-GI-ICS39603-BLOCKED-20261201T000221Z/solver-result.json
+src/solvers/scip/NativeMemoryTrace.cpp
+src/solvers/scip/NativeMemoryTrace.h

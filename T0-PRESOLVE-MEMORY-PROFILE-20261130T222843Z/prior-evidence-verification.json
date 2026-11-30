@@ -1,0 +1,18 @@
+{
+  "prior_evidence_directory": "/Users/amirpartovi/Desktop/CGSHOP2027-Tier0-Evidence/T0-NATIVE-MEMORY-FORENSICS-20261130T212715Z",
+  "prior_manifest_entries": 1513,
+  "prior_manifest_sha256": "0b6db6b3e6e52def717eb4e0e4446d3f539585c24a5f473c5389b87eb388a54a",
+  "verification_failures": [],
+  "prior_manifest_verified": true,
+  "prior_build_only_peak_mib": 937.859375,
+  "prior_profile_settings": {
+    "memory_cap_mib": 2218,
+    "memory_cap_bytes": 2325741568,
+    "sample_interval_seconds": 0.05,
+    "wall_timeout_seconds": 120,
+    "scip_sdk_path": "/Users/amirpartovi/opt/scip-10.1.0/scipoptsuite-10.1.0-macos13-arm64",
+    "threads": 1,
+    "randomization/permutevars": false,
+    "presolve_only_parameters_changed": false
+  }
+}
